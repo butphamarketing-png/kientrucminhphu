@@ -7,8 +7,8 @@ export const site = {
   slogan1: "Kiến tạo không gian sống",
   slogan2: "Hoàn thiện giá trị cuộc sống",
   greeting: "KIẾN TRÚC MINH PHÚ XIN KÍNH CHÀO QUÝ KHÁCH!",
-  phone: "0912 166 079",
-  phoneRaw: "0912166079",
+  phone: "0938 671 154",
+  phoneRaw: "0938671154",
   email: "minhphubuilding2022@gmail.com",
   website: "kientrucminhphu.com",
   address1Label: "Văn phòng chính",
@@ -16,7 +16,7 @@ export const site = {
   address2Label: "Văn phòng họp",
   address2:
     "Tầng 27 Tháp A Tòa nhà Viettel, Số 285 CMT8, P. Hòa Hưng, TP.HCM",
-  zalo: "https://zalo.me/0912166079",
+  zalo: "https://zalo.me/0938671154",
   facebook: "https://www.facebook.com/congtyxaydungtrongoi",
   messenger: "https://m.me/congtyxaydungtrongoi",
   mapEmbed:
@@ -382,7 +382,7 @@ export const news = [
       "xây nhà phố giá rẻ TP.HCM",
     ],
     excerpt:
-      "Xây nhà chỉ với 1 tỷ 3 vẫn làm được nhà phố ở được nếu chốt đúng số tầng, cấp hoàn thiện và dự phòng phát sinh. Minh Phú Building phân tích phương án thực tế 2026. Tư vấn miễn phí: 0912 166 079.",
+      "Xây nhà chỉ với 1 tỷ 3 vẫn làm được nhà phố ở được nếu chốt đúng số tầng, cấp hoàn thiện và dự phòng phát sinh. Minh Phú Building phân tích phương án thực tế 2026. Tư vấn miễn phí: 0938 671 154.",
     body: [
       "Nhiều gia chủ hỏi thẳng: xây nhà chỉ với 1 tỷ 3 thì được nhà thế nào? Câu trả lời ngắn là có — nếu 1 tỷ 3 là ngân sách thi công (chưa gồm tiền đất), và bạn chấp nhận nhà phố gọn, hoàn thiện phổ thông, mặt tiền tối giản. Bài viết này của Minh Phú Building nói rõ phạm vi làm được, hạng mục không nên cắt, và cách đọc dự toán để xây nhà chỉ với 1 tỷ 3 không bị “rẻ đầu – đội cuối”.",
       "Một tỷ ba không mua được biệt thự, cũng khó làm nhà 1 trệt 3–4 lầu hoàn thiện cao cấp tại TP.HCM. Nhưng với lô đất đã có, xây nhà chỉ với 1 tỷ 3 hoàn toàn có thể cho ra căn 1 trệt 1 lầu hoặc 1 trệt 2 lầu vừa ở, sáng và bền — miễn là thiết kế đúng công năng thay vì chạy theo chi tiết trang trí.",
@@ -439,7 +439,7 @@ export const news = [
         text: "Kết luận — nhận tư vấn phương án đúng 1 tỷ 3",
       },
       "Xây nhà chỉ với 1 tỷ 3 là khả thi khi kỳ vọng đúng: nhà phố gọn, hoàn thiện đủ ở, kết cấu và chống thấm không cắt. Sai lầm lớn nhất là nhìn nhà mẫu cao cấp rồi ép giá xuống 1 tỷ 3.",
-      "Nếu bạn đang có lô đất và ngân sách khoảng 1,3 tỷ, hãy gửi kích thước đất, số tầng mong muốn và ảnh hiện trạng. Minh Phú Building sẽ nói thẳng phương án nào làm được, phương án nào nên để giai đoạn 2. Liên hệ qua [trang liên hệ](/lien-he) hoặc hotline 0912 166 079.",
+      "Nếu bạn đang có lô đất và ngân sách khoảng 1,3 tỷ, hãy gửi kích thước đất, số tầng mong muốn và ảnh hiện trạng. Minh Phú Building sẽ nói thẳng phương án nào làm được, phương án nào nên để giai đoạn 2. Liên hệ qua [trang liên hệ](/lien-he) hoặc hotline 0938 671 154.",
       "Muốn xem hình khối nhà phố thực tế, ghé [thư viện nhà phố](/thu-vien/nha-pho) và [công trình tiêu biểu](/cong-trinh-tieu-bieu) để đối chiếu phong cách vừa túi tiền trước khi chốt thiết kế.",
     ],
     gallery: [
@@ -485,7 +485,7 @@ export const news = [
       "tối ưu nhà phố hẹp",
     ],
     excerpt:
-      "Thiết kế nhà phố mặt tiền 5m cần tối ưu thông tầng, mặt dựng và công năng. Minh Phú Building gợi ý 7 giải pháp sáng – rộng cho lô hẹp tại TP.HCM. Tư vấn miễn phí: 0912 166 079.",
+      "Thiết kế nhà phố mặt tiền 5m cần tối ưu thông tầng, mặt dựng và công năng. Minh Phú Building gợi ý 7 giải pháp sáng – rộng cho lô hẹp tại TP.HCM. Tư vấn miễn phí: 0938 671 154.",
     body: [
       "Lô đất hẹp là thực tế phổ biến tại TP.HCM. Thiết kế nhà phố mặt tiền 5m nếu làm đúng sẽ vẫn sáng, thoáng và đủ phòng ngủ; làm sai dễ tối, nóng và “bí” theo chiều sâu. Bài viết này của Minh Phú Building tổng hợp nguyên tắc và 7 giải pháp thực tế để thiết kế nhà phố mặt tiền 5m đạt công năng – thẩm mỹ trong ngân sách hợp lý.",
       "Nhiều gia chủ nghĩ mặt tiền hẹp đồng nghĩa với nhà chật. Thực tế, cảm giác rộng hay hẹp phụ thuộc cách tổ chức không gian hơn là con số mét ngang. Khi thiết kế nhà phố mặt tiền 5m, ưu tiên ánh sáng tự nhiên, giảm tường ngăn và chọn nội thất đúng tỷ lệ thường mang lại trải nghiệm ở tốt hơn nhà rộng nhưng bố trí rối.",
@@ -583,7 +583,7 @@ export const news = [
       "đơn giá xây nhà phố",
     ],
     excerpt:
-      "Báo giá xây nhà phố 2026 tại Minh Phú Building: phần thô, hoàn thiện và trọn gói minh bạch theo m². Nhận dự toán miễn phí theo hiện trạng — hotline 0912 166 079.",
+      "Báo giá xây nhà phố 2026 tại Minh Phú Building: phần thô, hoàn thiện và trọn gói minh bạch theo m². Nhận dự toán miễn phí theo hiện trạng — hotline 0938 671 154.",
     body: [
       "Trước khi ký hợp đồng, hầu hết gia chủ đều muốn nắm rõ ngân sách. Báo giá xây nhà phố 2026 giúp bạn hình dung chi phí phần thô, hoàn thiện và trọn gói theo m², đồng thời hiểu yếu tố nào làm thay đổi đơn giá. Bài viết dưới đây của Minh Phú Building tổng hợp khung tham khảo tại TP.HCM và cách nhận dự toán sát thực tế — không “giá ảo”, không bỏ sót hạng mục.",
       {

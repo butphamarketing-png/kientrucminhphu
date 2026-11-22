@@ -28,7 +28,7 @@ export const seoArticlesBatch5 = [
       "Sân trước nên rộng bao nhiêu? Đủ một lối xe và một khoảng ngồi, phần còn lại tùy đất. Số mét cụ thể chỉ có sau khi đo lô và khoảng lùi.",
       "Có thiết kế vườn luôn không? Có thể bố trí cao độ sân, lối đi và vị trí cây lớn trong hồ sơ nhà. Trồng cây chi tiết là hạng mục riêng.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế biệt thự nhà vườn, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế biệt thự nhà vườn, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "thiết kế biệt thự nhà vườn — ảnh 1" },
@@ -60,7 +60,7 @@ export const seoArticlesBatch5 = [
       "Tường chung có cửa được không? Không nên mở cửa hoặc cửa sổ xuyên vách chung.",
       "Song lập khác nhà phố liền kề thế nào? Song lập vẫn có sân và ít nhất một mặt thoáng riêng. Liền kề thường chỉ thoáng trước sau.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế biệt thự song lập, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế biệt thự song lập, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "thiết kế biệt thự song lập — ảnh 1" },
@@ -92,7 +92,7 @@ export const seoArticlesBatch5 = [
       "Mái bằng có nóng không? Nóng nếu không cách nhiệt và không có lớp dốc thoát nước. Phải ghi hạng mục này trong dự toán.",
       "Phòng khách có nên thông hai tầng không? Chỉ một khoảng. Thông hết sẽ mất một phòng ngủ trên lầu.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế biệt thự 2 tầng hiện đại, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế biệt thự 2 tầng hiện đại, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "thiết kế biệt thự 2 tầng hiện đại — ảnh 1" },
@@ -124,7 +124,7 @@ export const seoArticlesBatch5 = [
       "Nên lát đá hay để cỏ? Lối đi và chỗ xe nên cứng. Chỗ cây nên đất hoặc ô cỏ, có độ dốc, không bê tông kín gốc.",
       "Biệt thự sân vườn có làm trên đất hẹp không? Nếu hết đất sau khi trừ khoảng lùi thì đó là nhà phố có sân nhỏ, không phải biệt thự vườn.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế biệt thự sân vườn, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế biệt thự sân vườn, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "thiết kế biệt thự sân vườn — ảnh 1" },
@@ -156,7 +156,7 @@ export const seoArticlesBatch5 = [
       "Đất yếu có còn là trọn gói không? Vẫn làm được, nhưng cọc hoặc gia cố móng phải thành dòng việc, không để đến lúc đào mới báo thêm.",
       "Bao lâu thì xong? Tính bằng tháng, dài hơn nhà phố cùng sàn nếu có sân, mái phức tạp hoặc mặt tiền nhiều chi tiết. Lịch phải có mốc, không chỉ một câu hẹn.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với xây biệt thự trọn gói TP.HCM, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với xây biệt thự trọn gói TP.HCM, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "xây biệt thự trọn gói TP.HCM — ảnh 1" },
@@ -188,7 +188,7 @@ export const seoArticlesBatch5 = [
       "Biệt thự có đắt hơn nhà phố cùng sàn không? Thường có, vì mái, sân, mặt đứng và khoảng thoáng nhiều việc hơn một nhà ống.",
       "Nên trả theo đợt nào? Theo mốc móng, khung, mái, hoàn thiện và bàn giao, mỗi đợt có biên bản.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với xây biệt thự bao nhiêu tiền, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với xây biệt thự bao nhiêu tiền, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "xây biệt thự bao nhiêu tiền — ảnh 1" },
@@ -220,7 +220,7 @@ export const seoArticlesBatch5 = [
       "Nhà một tầng trên đất lớn có rẻ hơn nhà hai tầng không? Sàn ít hơn nhưng móng, mái và hàng rào vẫn lớn. Phải cộng đủ.",
       "Có báo giá khi chưa đo đất không? Chỉ là khung. Giá để ký cần kích thước và cao độ đường.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với xây biệt thự nhà vườn giá bao nhiêu, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với xây biệt thự nhà vườn giá bao nhiêu, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "xây biệt thự nhà vườn giá bao nhiêu — ảnh 1" },
@@ -252,7 +252,7 @@ export const seoArticlesBatch5 = [
       "Có nên để tum không? Chỉ khi cần chỗ thờ hoặc sân phơi. Tum ở được phải xem lại phép và cách nhiệt.",
       "Thang máy có tính trong hai tầng không? Là hạng mục thêm: hố pit, giếng, máy. Không nằm trong đơn giá xây tường.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với chi phí xây biệt thự 2 tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với chi phí xây biệt thự 2 tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "chi phí xây biệt thự 2 tầng — ảnh 1" },
@@ -284,7 +284,7 @@ export const seoArticlesBatch5 = [
       "Đất 100m2 có thành biệt thự vườn không? Khó nếu phải chừa khoảng lùi và chỗ xe. Thường là nhà phố có sân nhỏ.",
       "Đơn giá đã gồm hoàn thiện chưa? Phải hỏi. Phần thô và trọn gói là hai bảng khác nhau.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với chi phí xây biệt thự 100m2, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với chi phí xây biệt thự 100m2, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "chi phí xây biệt thự 100m2 — ảnh 1" },
@@ -316,7 +316,7 @@ export const seoArticlesBatch5 = [
       "Phào đắp ngoài trời có bền không? Phải đúng vật liệu ngoài trời và có mạch, mái che. Chỉ thạch cao trong nhà không mang ra mặt tiền.",
       "Có làm mặt tiền sau khi đã xây thô không? Làm được nếu kết cấu và ô cửa đã chừa đúng. Đắp lên cửa cũ thường lệch tỷ lệ.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với chi phí xây biệt thự tân cổ điển, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với chi phí xây biệt thự tân cổ điển, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "chi phí xây biệt thự tân cổ điển — ảnh 1" },
@@ -348,7 +348,7 @@ export const seoArticlesBatch5 = [
       "Ban công có nên chạy suốt mặt tiền không? Chỉ khi có mái che và thoát nước. Ban công dài không mái sẽ hắt mưa vào cửa.",
       "Màu nào dễ bền? Tường sáng, chi tiết đậm hơn một tông, chân tường dễ chùi. Tránh quá nhiều màu trên một mặt đứng.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với biệt thự tân cổ điển 2 tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với biệt thự tân cổ điển 2 tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "biệt thự tân cổ điển 2 tầng — ảnh 1" },
@@ -380,7 +380,7 @@ export const seoArticlesBatch5 = [
       "Có lợp ngói giả trên mái bằng không? Làm được kiểu giả mái, nhưng phải nói rõ là mái trang trí, thoát nước vẫn là mái bằng.",
       "Mái thái đội chiều cao công trình không? Có. Phải xem chiều cao cho phép của lô trước khi chốt độ dốc.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với biệt thự tân cổ điển mái thái, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với biệt thự tân cổ điển mái thái, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "biệt thự tân cổ điển mái thái — ảnh 1" },
@@ -412,7 +412,7 @@ export const seoArticlesBatch5 = [
       "Có phù hợp đất hẹp không? Mái đua cần đất hoặc khoảng lùi. Sát hàng rào thì đua sẽ vướng.",
       "Tôn giả ngói có dùng được không? Dùng được nếu ghi rõ trong hợp đồng và có cách nhiệt. Đừng để người mua tưởng là ngói đất nung.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với biệt thự hiện đại mái nhật, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với biệt thự hiện đại mái nhật, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "biệt thự hiện đại mái nhật — ảnh 1" },
@@ -444,7 +444,7 @@ export const seoArticlesBatch5 = [
       "Cỏ có sát kính không? Nên có một dải lát cứng sát cửa để đất và nước không vào nhà.",
       "Có làm hồ phản chiếu không? Làm được nếu có cấp thoát nước và không sát móng. Đây là việc riêng, không nằm trong xây tường.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với biệt thự hiện đại sân vườn, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với biệt thự hiện đại sân vườn, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "biệt thự hiện đại sân vườn — ảnh 1" },
@@ -476,7 +476,7 @@ export const seoArticlesBatch5 = [
       "Có hợp gia đình ba thế hệ không? Hợp nếu trệt có phòng ngủ riêng và vệ sinh riêng.",
       "Ban công có nên ít không? Một ban công có mái và thoát nước đủ dùng. Nhiều ban công nhỏ chỉ thêm thấm.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với biệt thự hiện đại 2 tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với biệt thự hiện đại 2 tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "biệt thự hiện đại 2 tầng — ảnh 1" },
@@ -508,7 +508,7 @@ export const seoArticlesBatch5 = [
       "Nhà phố ngang 4m có làm luxury được không? Được ở vật liệu và ánh sáng. Không làm được phòng khách rộng như biệt thự.",
       "Nên làm nội thất cùng lúc với xây không? Nên chốt trần, đèn âm và kích thước đá trước khi tô và đóng trần, để khỏi đục lại.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế nhà phong cách luxury, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế nhà phong cách luxury, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "thiết kế nhà phong cách luxury — ảnh 1" },
@@ -540,7 +540,7 @@ export const seoArticlesBatch5 = [
       "Có làm gác lửng dưới mái này không? Làm được nếu tường thu hồi và chiều cao cho phép. Phải xem có bị tính thêm tầng không.",
       "Hợp đất nhỏ không? Mái đua cần khoảng trống. Sát hàng rào bốn phía thì không còn hiên.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà vườn cấp 4 mái nhật, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà vườn cấp 4 mái nhật, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/1t2l/1t2l-01-thumbnail.png"), alt: "nhà vườn cấp 4 mái nhật — ảnh 1" },
@@ -572,7 +572,7 @@ export const seoArticlesBatch5 = [
       "Mái thái có ở được bên dưới không? Chỉ khi nâng tường và làm cửa. Khoảng thấp sát diềm mái chỉ để kho.",
       "Nên mấy phòng ngủ? Tùy bề ngang. Ba phòng là mức dễ đủ cửa sổ trên đất vườn phổ biến.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà vườn cấp 4 mái thái, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà vườn cấp 4 mái thái, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/1t2l/1t2l-01-thumbnail.png"), alt: "nhà vườn cấp 4 mái thái — ảnh 1" },
@@ -604,7 +604,7 @@ export const seoArticlesBatch5 = [
       "Có cần phòng khách lớn không? Vừa đủ chỗ ngồi. Đất nên nhường cho sân và phòng ngủ có cửa sổ.",
       "Phòng thờ đặt đâu? Cuối nhà hoặc gian riêng, yên, không đối bếp và vệ sinh.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà vườn cấp 4 3 phòng ngủ, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà vườn cấp 4 3 phòng ngủ, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/1t2l/1t2l-01-thumbnail.png"), alt: "nhà vườn cấp 4 3 phòng ngủ — ảnh 1" },
@@ -636,7 +636,7 @@ export const seoArticlesBatch5 = [
       "Mái thái nhà cấp 4 có gian thờ trên mái không? Không nên. Thờ đặt ở tầng trệt, gian riêng.",
       "Thiết kế xong xây ở đâu cũng được không? Móng và chiều cao phải theo đất thật. Bản vẽ mẫu chỉ là cách xếp phòng.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế nhà cấp 4 mái thái, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế nhà cấp 4 mái thái, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/1t2l/1t2l-01-thumbnail.png"), alt: "thiết kế nhà cấp 4 mái thái — ảnh 1" },
@@ -668,7 +668,7 @@ export const seoArticlesBatch5 = [
       "Nhà chữ L có lợi không? Lợi khi muốn ôm một sân trong. Giao mái và máng phải vẽ kỹ.",
       "Có làm ao nhỏ không? Chỉ khi thoát nước và thành ao không sát móng. Không phải việc mặc định của nhà cấp 4.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế nhà cấp 4 sân vườn, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế nhà cấp 4 sân vườn, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/1t2l/1t2l-01-thumbnail.png"), alt: "thiết kế nhà cấp 4 sân vườn — ảnh 1" },
@@ -700,7 +700,7 @@ export const seoArticlesBatch5 = [
       "Hướng bàn thờ ai quyết? Gia chủ chọn theo thói quen gia đình. Kiến trúc sắp chỗ đứng, cửa và chiều cao cho đúng chỗ đã chọn.",
       "Nhà cấp 4 mái thái có để bàn thờ sát nóc không? Không. Để ở tầng sử dụng, trần phẳng.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế nhà cấp 4 có phòng thờ, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế nhà cấp 4 có phòng thờ, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/1t2l/1t2l-01-thumbnail.png"), alt: "thiết kế nhà cấp 4 có phòng thờ — ảnh 1" },
@@ -732,7 +732,7 @@ export const seoArticlesBatch5 = [
       "Nên làm gác toàn bộ nhà không? Không. Chừa một khoảng thông để tầng dưới còn thoáng.",
       "Dùng gác làm phòng ngủ chính được không? Chỉ khi đứng được và có cửa sổ. Nếu không thì chỉ là chỗ nằm phụ hoặc kho.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế nhà cấp 4 có gác lửng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế nhà cấp 4 có gác lửng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/1t2l/1t2l-01-thumbnail.png"), alt: "thiết kế nhà cấp 4 có gác lửng — ảnh 1" },
@@ -764,7 +764,7 @@ export const seoArticlesBatch5 = [
       "Ở trong nhà lúc sửa được không? Việc mái và một phần phòng thì có thể. Đục nền và điện nước toàn nhà thì nên thu xếp chỗ ở tạm.",
       "Có giữ mái tôn không? Giữ được nếu khung còn tốt và chỉ thay tấm, kèm trần cách nhiệt. Khung võng thì phải làm lại.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với cải tạo nhà cấp 4 cũ, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với cải tạo nhà cấp 4 cũ, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/1t2l/1t2l-01-thumbnail.png"), alt: "cải tạo nhà cấp 4 cũ — ảnh 1" },
@@ -796,7 +796,7 @@ export const seoArticlesBatch5 = [
       "Có cần xin phép không? Thêm sàn và đụng kết cấu thì nên làm hồ sơ. Đừng thi công xong mới hỏi.",
       "Gác bằng gỗ hay bê tông? Gỗ nhẹ hơn, hợp cải tạo nếu nhịp ngắn. Bê tông nặng hơn và cần dầm, chỉ làm khi kết cấu chịu được.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với cải tạo nhà cấp 4 thành gác lửng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với cải tạo nhà cấp 4 thành gác lửng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/1t2l/1t2l-01-thumbnail.png"), alt: "cải tạo nhà cấp 4 thành gác lửng — ảnh 1" },
@@ -828,7 +828,7 @@ export const seoArticlesBatch5 = [
       "Có rẻ hơn xây mới không? Khi kết cấu cũ còn dùng được thì thường rẻ hơn. Khi phải gia cố gần như làm lại móng thì nên so một phương án xây mới.",
       "Nhà liền kề có nâng được không? Được nếu xử lý mạch nhà bên, che chắn và không tựa giáo vào tường hàng xóm mà chưa thỏa thuận.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với chi phí nâng tầng nhà cấp 4, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với chi phí nâng tầng nhà cấp 4, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/1t2l/1t2l-01-thumbnail.png"), alt: "chi phí nâng tầng nhà cấp 4 — ảnh 1" },
@@ -860,7 +860,7 @@ export const seoArticlesBatch5 = [
       "Mặt tiền hẹp có làm bốn tầng không? Làm được nếu mỗi tầng ít phòng và có giếng. Không chia ba phòng ngủ trên một sàn ngang 4m.",
       "Nên thờ ở tầng mấy? Tầng trên hoặc tum, yên, không đối vệ sinh.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố 4 tầng hiện đại, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố 4 tầng hiện đại, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố 4 tầng hiện đại — ảnh 1" },
@@ -892,7 +892,7 @@ export const seoArticlesBatch5 = [
       "Có gắn vào nhà đang ở không? Khó và đắt hơn làm từ đầu. Chỉ xét khi giếng đã chừa hoặc có khoảng sân trong.",
       "Mất điện thì sao? Vẫn có thang bộ cạnh đó. Không bỏ thang bộ.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố 4 tầng có thang máy, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố 4 tầng có thang máy, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố 4 tầng có thang máy — ảnh 1" },
@@ -924,7 +924,7 @@ export const seoArticlesBatch5 = [
       "Bốn tầng trên đất 5m có tối không? Tối nếu không có giếng hoặc sân sau.",
       "Có làm hai mặt đứng khác nhau không? Mặt tiền là mặt chính. Mặt hông nếu là nhà góc thì mới mở cửa.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố 4 tầng mặt tiền 5m, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố 4 tầng mặt tiền 5m, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố 4 tầng mặt tiền 5m — ảnh 1" },
@@ -956,7 +956,7 @@ export const seoArticlesBatch5 = [
       "Gara sâu bao nhiêu? Khoảng một xe hơi cộng cửa, nếu muốn xe trong nhà. Phần còn lại mới là chỗ ở trệt.",
       "Bốn tầng có cần thang máy trên lô này không? Không bắt buộc. Nếu làm, giếng máy lấy một phần của dải 5m, phòng sẽ hẹp hơn.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố 4 tầng 5x20, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố 4 tầng 5x20, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố 4 tầng 5x20 — ảnh 1" },
@@ -988,7 +988,7 @@ export const seoArticlesBatch5 = [
       "Tum có làm nhà nóng thêm không? Khối tum che một phần sân thượng. Phần mái còn lại vẫn phải cách nhiệt.",
       "Nên đặt bồn nước ở tum không? Được nếu kết cấu tính tải bồn và có lối sửa ống.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố 4 tầng 1 tum, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố 4 tầng 1 tum, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố 4 tầng 1 tum — ảnh 1" },
@@ -1020,7 +1020,7 @@ export const seoArticlesBatch5 = [
       "Sân thượng tầng năm dùng được không? Dùng được nếu chống thấm, có lan can và một mái che. Sàn trần nắng thì chỉ để kỹ thuật.",
       "Nhà trong hẻm có làm năm tầng không? Làm được nếu phép cho phép và có phương án chuyển vật tư. Phải ghi tiền vận chuyển.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố 5 tầng hiện đại, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố 5 tầng hiện đại, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố 5 tầng hiện đại — ảnh 1" },
@@ -1052,7 +1052,7 @@ export const seoArticlesBatch5 = [
       "Thang máy có ồn không? Đặt giếng không áp đầu giường. Phòng ngủ cách một tường với máy.",
       "Mất diện tích nhiều không? Mỗi tầng mất một ô cố định. Năm tầng là năm lần ô đó, phải chấp nhận trước khi làm.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố 5 tầng có thang máy, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố 5 tầng có thang máy, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố 5 tầng có thang máy — ảnh 1" },
@@ -1084,7 +1084,7 @@ export const seoArticlesBatch5 = [
       "Bếp ở trệt hay ở lầu? Ở lầu một nếu trệt để xe hoặc bán hàng. Ở trệt nếu không kinh doanh và muốn nấu gần sân sau.",
       "Có gara được không? Tùy bề ngang. Dưới 4m thì khó xe hơi. Từ 5m trở lên mới nên tính xe trong nhà.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố 1 trệt 3 lầu, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố 1 trệt 3 lầu, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố 1 trệt 3 lầu — ảnh 1" },
@@ -1116,7 +1116,7 @@ export const seoArticlesBatch5 = [
       "Tum có nằm trong bốn lầu không? Không nếu tum chỉ là mái và chỗ thờ nhỏ. Phải ghi riêng.",
       "Nhà cao có nóng tầng trên không? Có nếu mái không cách nhiệt. Tầng sát mái cần trần cách nhiệt và cửa không hướng tây trần.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố 1 trệt 4 lầu, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố 1 trệt 4 lầu, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố 1 trệt 4 lầu — ảnh 1" },
@@ -1148,7 +1148,7 @@ export const seoArticlesBatch5 = [
       "Nhà kinh doanh có nên lửng không? Nên nếu cần kho sát quầy. Không nên nếu lửng chắn biển hiệu và cửa.",
       "Có xin phép riêng cho lửng không? Lửng nằm trong hồ sơ nhà. Diện tích và chiều cao phải đúng bản vẽ nộp, không đổ lớn hơn lúc thi công.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố 1 trệt 1 lửng 3 lầu, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố 1 trệt 1 lửng 3 lầu, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố 1 trệt 1 lửng 3 lầu — ảnh 1" },
@@ -1180,7 +1180,7 @@ export const seoArticlesBatch5 = [
       "Làm mấy tầng vừa? Ba đến bốn sàn ở là mức dễ dùng. Thêm tầng chỉ khi phép cho phép và gia đình cần phòng.",
       "Có gara ô tô không? Ngang 5m thường được một xe nếu hẻm vào được và chiều sâu nhường khoảng 4 đến 5m.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế nhà phố 5x20, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế nhà phố 5x20, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "thiết kế nhà phố 5x20 — ảnh 1" },
@@ -1212,7 +1212,7 @@ export const seoArticlesBatch5 = [
       "Bếp nên ở tầng nào? Trệt phía sau hoặc lầu một cạnh giếng. Trệt phía sau dễ ra sân ướt.",
       "Có tum không? Không bắt buộc với ba tầng. Thờ có thể ở một góc lầu hai nếu yên.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố 5x20 3 tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố 5x20 3 tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố 5x20 3 tầng — ảnh 1" },
@@ -1244,7 +1244,7 @@ export const seoArticlesBatch5 = [
       "Gara có tính vào mét sàn không? Có sàn thì thường được tính trong diện tích xây dựng theo cách tính của dự toán. Hãy hỏi rõ cách đo.",
       "Hẻm nhỏ có nên gara ô tô không? Nếu xe không vào hẻm thì gara trong nhà không dùng được. Xem hẻm trước.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố 5x20 có gara, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố 5x20 có gara, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố 5x20 có gara — ảnh 1" },
@@ -1276,7 +1276,7 @@ export const seoArticlesBatch5 = [
       "Có giếng trời được không? Nên có một ô cuối hoặc giữa. Không có thì phòng sau chỉ dùng điện ban ngày.",
       "Mở rộng sang đất bên có được không? Chỉ khi đất bên là của mình và hồ sơ cho phép. Không xây lên tường nhà hàng xóm.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế nhà phố 4x15, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế nhà phố 4x15, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "thiết kế nhà phố 4x15 — ảnh 1" },
@@ -1308,7 +1308,7 @@ export const seoArticlesBatch5 = [
       "Có nên làm tum không? Chỉ khi cần thờ. Tum trên nhà hẹp phải cách nhiệt kẻo tầng trên nóng.",
       "Nên mấy tầng? Hai đến ba sàn ở là dễ. Thêm tầng khi cần phòng và phép cho phép.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế nhà phố 4x16, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế nhà phố 4x16, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "thiết kế nhà phố 4x16 — ảnh 1" },
@@ -1340,7 +1340,7 @@ export const seoArticlesBatch5 = [
       "Nhà 6m có cần giếng không? Vẫn cần nếu chiều sâu lớn. Mặt tiền rộng không cứu được phòng cuối nhà.",
       "Ban công 6m có nên chạy hết không? Một đoạn có mái và thoát nước là đủ. Ban công suốt nhà dễ hắt mưa vào các phòng.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố mặt tiền 6m hiện đại, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố mặt tiền 6m hiện đại, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố mặt tiền 6m hiện đại — ảnh 1" },
@@ -1372,7 +1372,7 @@ export const seoArticlesBatch5 = [
       "Có làm tầng hầm không? 6m là ngang bắt đầu nghĩ được đến hầm, nhưng phải có chiều sâu và cao độ vỉa hè. Không phải lô 6m nào cũng đào hầm.",
       "Xe bán tải có vào không? Phải đo chiều cao cửa và dốc. Đừng lấy kích thước xe con.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố mặt tiền 6m có gara, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố mặt tiền 6m có gara, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố mặt tiền 6m có gara — ảnh 1" },
@@ -1404,7 +1404,7 @@ export const seoArticlesBatch5 = [
       "Có nên mua nội thất sẵn không? Khó vừa. Nên đóng theo kích thước còn lại sau thang.",
       "Giếng trời đặt đâu? Cuối nhà hoặc một khe giữa, đủ để bếp và cầu thang có sáng. Khe quá nhỏ không gọi là giếng.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế nhà phố mặt tiền 3m, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế nhà phố mặt tiền 3m, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "thiết kế nhà phố mặt tiền 3m — ảnh 1" },
@@ -1436,7 +1436,7 @@ export const seoArticlesBatch5 = [
       "Nên đặt cửa chính mặt nào? Mặt dễ vào và ít ồn hơn. Mặt kia có thể là cửa phụ hoặc chỉ cửa sổ.",
       "Có được đua ô văng cả hai mặt không? Chỉ trong khoảng lùi cho phép từng mặt. Hai mặt có thể khác nhau.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố 2 mặt tiền hiện đại, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố 2 mặt tiền hiện đại, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố 2 mặt tiền hiện đại — ảnh 1" },
@@ -1468,7 +1468,7 @@ export const seoArticlesBatch5 = [
       "Bếp gia đình đặt đâu? Tầng trên hoặc phía sau có cửa riêng, không giữa quầy hàng.",
       "Nhà góc có nóng không? Có nếu hai mặt đều kính. Phải che mặt nắng.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố 2 mặt tiền kinh doanh, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố 2 mặt tiền kinh doanh, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố 2 mặt tiền kinh doanh — ảnh 1" },
@@ -1500,7 +1500,7 @@ export const seoArticlesBatch5 = [
       "Hầm có được tính là tầng không? Cách tính theo hồ sơ và quy định tại lô. Phải thể hiện đúng trên bản vẽ nộp phép, không đào sâu hơn bản vẽ.",
       "Xe máy hay xe hơi? Phải chốt trước. Chiều cao và dốc của hai loại không giống nhau.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế nhà phố có tầng hầm để xe, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế nhà phố có tầng hầm để xe, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "thiết kế nhà phố có tầng hầm để xe — ảnh 1" },
@@ -1532,7 +1532,7 @@ export const seoArticlesBatch5 = [
       "Khác hầm để xe thế nào? Bán hầm nổi hơn, dốc ngắn, có ánh sáng. Hầm kín sâu và phải xử lý nước kỹ hơn.",
       "Nhà mặt tiền hẹp có làm không? Khó nếu không đủ chỗ dốc và cửa. Ngang khoảng 6m trở lên dễ bố trí hơn.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố có tầng bán hầm, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố có tầng bán hầm, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "nhà phố có tầng bán hầm — ảnh 1" },
@@ -1564,7 +1564,7 @@ export const seoArticlesBatch5 = [
       "Có cần bơm không? Nên có hố thu và phương án bơm khi mưa lớn, dù là bán hầm hay hầm.",
       "Nhà đang có móng nông có đào hầm không? Cải tạo thành hầm là chuyện khác xây mới. Phải xem móng hiện tại, nhiều căn không đào được.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố mặt tiền 6m có tầng hầm, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố mặt tiền 6m có tầng hầm, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "nhà phố mặt tiền 6m có tầng hầm — ảnh 1" },
@@ -1596,7 +1596,7 @@ export const seoArticlesBatch5 = [
       "Có dễ nứt không? Dễ sai nếu không có hồ sơ cao độ. Làm đúng bản vẽ thì là một kiểu kết cấu bình thường, không phải nhà tạm.",
       "Nhà ống sâu có hợp không? Hợp vì khối sau nâng lên để đón sáng. Nhà ngắn thì lợi ít, bậc thang lại nhiều.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế nhà phố lệch tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế nhà phố lệch tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "thiết kế nhà phố lệch tầng — ảnh 1" },
@@ -1628,7 +1628,7 @@ export const seoArticlesBatch5 = [
       "Bếp nên ở khối nào? Khối sau, cao hơn một chút, có cửa. Khói không dồn vào phòng khách khối trước.",
       "Có gara ở khối trước không? Được nếu chiều sâu khối trước đủ xe và cửa. Khối sau bắt đầu sau gara.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố lệch tầng 5x20, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố lệch tầng 5x20, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "nhà phố lệch tầng 5x20 — ảnh 1" },
@@ -1660,7 +1660,7 @@ export const seoArticlesBatch5 = [
       "Có dùng được móng của nhà thẳng tầng không? Móng theo tải và đất, không theo tên lệch tầng. Vẫn phải tính.",
       "Kiểm tra lúc đổ bê tông thế nào? Đối chiếu cao độ trên mặt cắt tại từng sàn, chụp cốp pha trước khi đổ.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với kết cấu nhà phố lệch tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với kết cấu nhà phố lệch tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "kết cấu nhà phố lệch tầng — ảnh 1" },
@@ -1692,7 +1692,7 @@ export const seoArticlesBatch5 = [
       "Tầng ba có nóng không? Đỡ hơn mái bằng nếu có trần cách nhiệt. Trần sát ngói mà không cách nhiệt thì vẫn nóng.",
       "Có làm tum dưới mái thái không? Tum và mái thái dễ đụng nhau. Nên chọn một: hoặc tum mái bằng, hoặc mái thái phủ khối chính.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố mái thái 3 tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố mái thái 3 tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "nhà phố mái thái 3 tầng — ảnh 1" },
@@ -1724,7 +1724,7 @@ export const seoArticlesBatch5 = [
       "Có sơn mái màu tối được không? Được nếu vật liệu chịu nắng. Màu tối hấp nhiệt hơn, trần dưới mái càng cần cách nhiệt.",
       "Nhà 4m có mái thái hiện đại không? Có. Mái giản còn hợp nhà hẹp hơn mái nhiều chi tiết.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố mái thái hiện đại, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố mái thái hiện đại, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "nhà phố mái thái hiện đại — ảnh 1" },
@@ -1756,7 +1756,7 @@ export const seoArticlesBatch5 = [
       "Nhà phố sát nhau có đua mái được không? Đua về phía trước nhiều hơn về hai bên. Bên hông thường không có chỗ.",
       "Tôn giả ngói có ổn không? Ổn nếu ghi rõ và có cách nhiệt. Đừng để hợp đồng ghi ngói trong khi thi công lợp tôn.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố mái nhật 3 tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố mái nhật 3 tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "nhà phố mái nhật 3 tầng — ảnh 1" },
@@ -1788,7 +1788,7 @@ export const seoArticlesBatch5 = [
       "Có cần tum không? Không bắt buộc. Thờ có thể trong nhà nếu mái phủ hết sân thượng.",
       "Màu mái và tường có nên trùng không? Gần nhau thì khối nhà liền. Mái đậm hơn một chút cũng được, miễn đừng thêm màu thứ ba.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố hiện đại mái nhật, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố hiện đại mái nhật, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "nhà phố hiện đại mái nhật — ảnh 1" },
@@ -1820,7 +1820,7 @@ export const seoArticlesBatch5 = [
       "Có bị tính thêm tầng không? Nếu thành phòng ở có cửa và chiều cao dùng được thì phải thể hiện trong hồ sơ, không gọi là mái cho xong.",
       "Nhà hẹp có nên không? Cân nhắc. Kết cấu mái phức tạp trong khi sàn sử dụng thêm không nhiều.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố mái mansard, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố mái mansard, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "nhà phố mái mansard — ảnh 1" },
@@ -1852,7 +1852,7 @@ export const seoArticlesBatch5 = [
       "Tum có cầu thang ngoài không? Nên thang trong nhà, có cửa. Thang ngoài trời trơn khi mưa và khó khóa.",
       "Có đặt bàn thờ ngoài sân thượng không? Nên trong phòng tum có mái. Ngoài trời chỉ là sân phơi.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với tầng tum nhà phố, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với tầng tum nhà phố, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "tầng tum nhà phố — ảnh 1" },
@@ -1884,7 +1884,7 @@ export const seoArticlesBatch5 = [
       "Có trồng cây dưới giếng không? Cây nhỏ được nếu còn lối vệ sinh và nước thoát. Cây lớn sẽ tối và rễ ẩm.",
       "Nhà 4m có giếng giữa được không? Được một ô nhỏ cuối hoặc giữa. Phải chấp nhận bớt một phần phòng.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với giếng trời giữa nhà ống, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với giếng trời giữa nhà ống, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "giếng trời giữa nhà ống — ảnh 1" },
@@ -1916,7 +1916,7 @@ export const seoArticlesBatch5 = [
       "Nhà ngắn có cần không? Nhà sâu cần hơn. Nhà ngắn nếu có cửa sau thì có thể chỉ cần cửa sổ.",
       "Có được xây chuồng hoặc kho ở đó không? Kho kín sẽ bịt đúng chỗ sáng. Nên là sân hoặc giặt có mái hở.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với giếng trời cuối nhà ống, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với giếng trời cuối nhà ống, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "giếng trời cuối nhà ống — ảnh 1" },
@@ -1948,7 +1948,7 @@ export const seoArticlesBatch5 = [
       "Giếng bao nhiêu mét vuông là vừa? Với nhà phố hẹp, một ô hơn một mét mỗi chiều thường bắt đầu có tác dụng. Nhà rất nhỏ thì phải cân lại cả mặt bằng.",
       "Mái kính có tính vào kích thước không? Có. Khung và mái làm ô sáng nhỏ đi, và phải có cách thoát nước trên mái đó.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với kích thước giếng trời nhà ống, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với kích thước giếng trời nhà ống, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "kích thước giếng trời nhà ống — ảnh 1" },
@@ -1980,7 +1980,7 @@ export const seoArticlesBatch5 = [
       "Có nên treo đèn giữa giếng không? Đèn nhỏ được. Đèn chùm thấp vướng tầm nhìn và khó lau.",
       "Giếng cuối hay giữa tốt hơn? Giữa sáng đều các tầng. Cuối cứu bếp. Nhà sâu có thể cần đúng chỗ đang tối, không cần cả hai nếu đất hẹp.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với phong thủy giếng trời nhà ống, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với phong thủy giếng trời nhà ống, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "phong thủy giếng trời nhà ống — ảnh 1" },
@@ -2012,7 +2012,7 @@ export const seoArticlesBatch5 = [
       "Phòng thờ có cửa sổ được không? Nên có gió và sáng nhẹ, cửa không mở thẳng vào bàn thờ nếu mưa tạt.",
       "Nhà 4m có phòng thờ riêng không? Khó có phòng rộng. Có thể một gian cuối tầng trên, đủ bàn và chỗ đứng.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế phòng thờ nhà ống, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế phòng thờ nhà ống, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "thiết kế phòng thờ nhà ống — ảnh 1" },
@@ -2044,7 +2044,7 @@ export const seoArticlesBatch5 = [
       "Có nên mở cả mặt trước tum không? Mở có che mưa. Mở trần thì không đặt bàn thờ sát mép.",
       "Thang nào lên tum? Thang trong nhà, cửa khóa được. Tránh thang sắt ngoài trời làm lối chính.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế phòng thờ trên tum, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế phòng thờ trên tum, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "thiết kế phòng thờ trên tum — ảnh 1" },
@@ -2076,7 +2076,7 @@ export const seoArticlesBatch5 = [
       "Có nóng không? Nóng nếu không che. Phải có mái đua, lam hoặc kính có xử lý nắng.",
       "Khác giếng trời thế nào? Thông tầng là khoảng phòng khách cao. Giếng trời là ô trống lấy sáng, có thể nhỏ hơn và đi suốt các tầng.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với phòng khách thông tầng nhà phố, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với phòng khách thông tầng nhà phố, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "phòng khách thông tầng nhà phố — ảnh 1" },
@@ -2108,7 +2108,7 @@ export const seoArticlesBatch5 = [
       "Màu trắng có lỗi không? Dễ bền và dễ phối. Chân tường nên màu dễ chùi vì sát đường.",
       "Làm mặt tiền sau khi ở được không? Sơn và lam thì được. Đổi cửa lớn thì đụng kết cấu và phải xem đà, cột.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế mặt tiền nhà phố hiện đại, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế mặt tiền nhà phố hiện đại, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "thiết kế mặt tiền nhà phố hiện đại — ảnh 1" },
@@ -2140,7 +2140,7 @@ export const seoArticlesBatch5 = [
       "Lam ngang hay dọc? Tùy hướng nắng xiên vào mặt nhà. Bản vẽ mặt đứng nên thử bóng đổ, không chọn theo ảnh.",
       "Cây ban công có đủ che không? Chỉ hỗ trợ. Vẫn cần mái hoặc lam vì cây chưa lớn và ngày mưa gió không che kín.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế mặt tiền nhà phố hướng tây, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế mặt tiền nhà phố hướng tây, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "thiết kế mặt tiền nhà phố hướng tây — ảnh 1" },
@@ -2172,7 +2172,7 @@ export const seoArticlesBatch5 = [
       "Đá tối màu có nên không? Hạn chế ở mặt nắng. Tối hấp nhiệt và dễ thấy ố nếu gần đường.",
       "Ốp lên nhà cũ được không? Được nếu tường thẳng, đủ chịu lực và xử lý ẩm trước. Tường yếu thì không treo đá dày.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với đá ốp mặt tiền nhà phố, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với đá ốp mặt tiền nhà phố, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "đá ốp mặt tiền nhà phố — ảnh 1" },
@@ -2204,7 +2204,7 @@ export const seoArticlesBatch5 = [
       "Có nên giống nhà hàng xóm không? Không cần trùng mã. Tránh đối màu quá gắt sát mặt tiền họ.",
       "Bao lâu sơn lại? Tùy hướng nắng và loại sơn. Mặt tây xuống màu nhanh hơn. Không có một mốc cho mọi nhà.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với phối màu sơn ngoại thất nhà ống, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với phối màu sơn ngoại thất nhà ống, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "phối màu sơn ngoại thất nhà ống — ảnh 1" },
@@ -2236,7 +2236,7 @@ export const seoArticlesBatch5 = [
       "Ban công bao nhiêu mét là dùng được? Phải đủ đứng và có lan can. Số sâu tối đa còn phụ thuộc khoảng lùi, không copy từ nhà khác.",
       "Có đóng cửa kính bao ban công không? Làm được nếu tính thoát nhiệt và không biến ban công thành phòng ở trái với hồ sơ.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế ban công nhà phố, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế ban công nhà phố, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "thiết kế ban công nhà phố — ảnh 1" },
@@ -2268,7 +2268,7 @@ export const seoArticlesBatch5 = [
       "Màu nào dễ dùng? Kem, gỗ ấm, xanh trầm một mảng. Tránh phủ gỗ đen mọi tường.",
       "Có gồm thi công không? Thiết kế và thi công nên cùng một bộ bản vẽ để tủ vừa lỗ chờ điện.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế nội thất nhà phố phong cách indochine, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế nội thất nhà phố phong cách indochine, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/hoan-thien-ngoai/htnn-01-thumbnail.png"), alt: "thiết kế nội thất nhà phố phong cách indochine — ảnh 1" },
@@ -2300,7 +2300,7 @@ export const seoArticlesBatch5 = [
       "Nhà có trẻ nhỏ có hợp không? Hợp nếu tủ có chỗ chứa đồ chơi. Phong cách ít đồ chỉ đẹp khi đồ có nơi cất.",
       "Có dùng được nội thất sẵn không? Một phần. Tủ sát trần và sát cột thì nên đóng theo đo đạc.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế nội thất nhà phố japandi, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế nội thất nhà phố japandi, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/hoan-thien-ngoai/htnn-01-thumbnail.png"), alt: "thiết kế nội thất nhà phố japandi — ảnh 1" },
@@ -2332,7 +2332,7 @@ export const seoArticlesBatch5 = [
       "Có sơn lại tường không? Thường có, vì lắp tủ hay làm xước. Nên để sơn hoàn thiện sau khi tủ đã vào vị trí khung.",
       "Indochine có đắt hơn tủ bếp thường không? Đắt hơn nếu nhiều gỗ và chi tiết. Có thể chỉ indochine ở phòng khách, bếp làm giản để giữ giá.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế thi công nội thất indochine, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế thi công nội thất indochine, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/hoan-thien-ngoai/htnn-01-thumbnail.png"), alt: "thiết kế thi công nội thất indochine — ảnh 1" },
@@ -2364,7 +2364,7 @@ export const seoArticlesBatch5 = [
       "Tầng kinh doanh có làm gỗ nhiều không? Không nên. Dùng vật liệu lau được. Gỗ để tầng ở.",
       "Thang máy có ảnh hưởng nội thất không? Có. Chừa sảnh cửa máy, không kê tủ chắn cửa tầng.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế nội thất nhà phố 4 tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế nội thất nhà phố 4 tầng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/hoan-thien-ngoai/htnn-01-thumbnail.png"), alt: "thiết kế nội thất nhà phố 4 tầng — ảnh 1" },
@@ -2396,7 +2396,7 @@ export const seoArticlesBatch5 = [
       "Đặt tầng một có sao không? Được khi tầng trên không có chỗ. Nếu trệt là cửa hàng thì nên đưa lên tầng ở.",
       "Hướng nào? Gia chủ chọn. Thiết kế lo khoảng trống, chiều cao và hướng cửa cho đúng chỗ đã chọn.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế bàn thờ trong phòng khách nhà ống, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế bàn thờ trong phòng khách nhà ống, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/hoan-thien-ngoai/htnn-01-thumbnail.png"), alt: "thiết kế bàn thờ trong phòng khách nhà ống — ảnh 1" },
@@ -2428,7 +2428,7 @@ export const seoArticlesBatch5 = [
       "Tự mua gạch có trừ được tiền không? Được nếu hợp đồng ghi đơn giá nhân công riêng và trừ vật tư chủ nhà cấp. Phải chốt trước khi thi công.",
       "Mét nào? Hỏi người báo giá đang nhân với mét nào. Đừng tự lấy chiều ngang nhân chiều dài đất.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với chi phí hoàn thiện nhà phố theo m2, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với chi phí hoàn thiện nhà phố theo m2, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/hoan-thien-ngoai/htnn-01-thumbnail.png"), alt: "chi phí hoàn thiện nhà phố theo m2 — ảnh 1" },
@@ -2460,7 +2460,7 @@ export const seoArticlesBatch5 = [
       "Nhà trong hẻm có cùng đơn giá không? Hay cao hơn vì vận chuyển. Phải thành một dòng.",
       "Có nên khóa giá cả năm không? Khóa theo hồ sơ và mốc vật tư của hợp đồng đó, không khóa suông cho mọi căn phát sinh sau.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với đơn giá xây dựng TP.HCM 2026, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với đơn giá xây dựng TP.HCM 2026, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "đơn giá xây dựng TP.HCM 2026 — ảnh 1" },
@@ -2492,7 +2492,7 @@ export const seoArticlesBatch5 = [
       "Khác thuê nhân công thế nào? Trọn gói gồm vật tư và công, một đầu mối. Nhân công là mình tự mua vật tư.",
       "Thanh toán mấy đợt? Theo móng, khung, mái, hoàn thiện, bàn giao. Mỗi đợt có biên bản.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với đơn giá xây dựng trọn gói TP.HCM, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với đơn giá xây dựng trọn gói TP.HCM, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "đơn giá xây dựng trọn gói TP.HCM — ảnh 1" },
@@ -2524,7 +2524,7 @@ export const seoArticlesBatch5 = [
       "Có hợp đồng với đội thợ không? Nên có, ghi việc, đơn giá, thời gian và ai chịu việc làm sai.",
       "Giá 2026 có dùng cho năm sau không? Chỉ là mốc tham khảo. Hợp đồng ghi giá tại thời điểm ký.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với đơn giá nhân công xây dựng TP.HCM 2026, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với đơn giá nhân công xây dựng TP.HCM 2026, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "đơn giá nhân công xây dựng TP.HCM 2026 — ảnh 1" },
@@ -2556,7 +2556,7 @@ export const seoArticlesBatch5 = [
       "Đất yếu có còn trong 2 tỷ không? Cọc có thể ăn một phần lớn. Phải biết đất trước khi giữ con số.",
       "Xây ở hẻm có khác không? Có thêm vận chuyển. 2 tỷ trên mặt tiền dễ vào không bằng 2 tỷ trong hẻm phải bê vác.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với xây nhà trọn gói 2 tỷ, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với xây nhà trọn gói 2 tỷ, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "xây nhà trọn gói 2 tỷ — ảnh 1" },
@@ -2588,7 +2588,7 @@ export const seoArticlesBatch5 = [
       "Nhà 5x20 ba tầng có vừa không? Sàn lớn. Phải nhân mét thật. Đừng lấy ví dụ nhà 4x12.",
       "Có nên giảm thép để vừa tiền không? Không. Giảm hoàn thiện được, không giảm kết cấu cho đủ một con số.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với xây nhà 3 tầng với 2 tỷ, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với xây nhà 3 tầng với 2 tỷ, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "xây nhà 3 tầng với 2 tỷ — ảnh 1" },
@@ -2620,7 +2620,7 @@ export const seoArticlesBatch5 = [
       "Có gồm mua nội thất không? Chỉ gồm nếu danh mục có. Tầm 3 tỷ nói về xây nhà thường là thô và hoàn thiện cơ bản.",
       "Nên ký một lần hết 3 tỷ không? Ký theo giai đoạn, sát khối lượng đã đo.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với xây nhà tầm 3 tỷ, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với xây nhà tầm 3 tỷ, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "xây nhà tầm 3 tỷ — ảnh 1" },
@@ -2652,7 +2652,7 @@ export const seoArticlesBatch5 = [
       "Cải tạo có vừa hơn xây mới không? Khi tường và móng còn dùng được thì thường vừa hơn. Khi phải gia cố gần như làm lại thì không.",
       "Có xây ba tầng bằng 1,5 tỷ không? Chỉ khi mỗi sàn rất nhỏ và hoàn thiện cơ bản. Phải ra mét sàn trước khi nhận lời.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với xây nhà 1,5 tỷ, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với xây nhà 1,5 tỷ, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "xây nhà 1,5 tỷ — ảnh 1" },
@@ -2684,7 +2684,7 @@ export const seoArticlesBatch5 = [
       "Nhà cải tạo có xin không? Đụng kết cấu, nâng tầng, đổi mặt tiền lớn thì thường cần hồ sơ. Sơn và sửa nhỏ là chuyện khác. Việc nào phải xin, đối chiếu tại địa phương.",
       "Minh Phú có nộp hộ không? Có thể chuẩn bị bản vẽ và hướng dẫn thành phần hồ sơ. Giấy đất và chữ ký chủ nhà vẫn là của gia chủ.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với xin giấy phép xây dựng nhà ở mất bao lâu, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với xin giấy phép xây dựng nhà ở mất bao lâu, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "xin giấy phép xây dựng nhà ở mất bao lâu — ảnh 1" },
@@ -2716,7 +2716,7 @@ export const seoArticlesBatch5 = [
       "Bản vẽ gồm những gì? Tối thiểu đủ để thấy mặt bằng, mặt đứng, mặt cắt và vị trí trên đất. Chi tiết do hồ sơ yêu cầu.",
       "Nhà trong hẻm có khác giấy tờ không? Có thể khác về phần thể hiện lối vào và khoảng lùi. Vẫn hỏi đúng quận.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với giấy tờ xin giấy phép xây dựng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với giấy tờ xin giấy phép xây dựng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "giấy tờ xin giấy phép xây dựng — ảnh 1" },
@@ -2748,7 +2748,7 @@ export const seoArticlesBatch5 = [
       "Nhà nhỏ có rẻ hồ sơ hơn không? Ít bản vẽ hơn thì tiền vẽ có thể thấp hơn, nhưng không bỏ được giấy đất và bước nộp.",
       "Đã có bản vẽ nội thất thì xin phép được chưa? Chưa đủ nếu thiếu hồ sơ thể hiện xây dựng, ranh và mặt đứng đúng yêu cầu nộp.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với chi phí xin giấy phép xây dựng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với chi phí xin giấy phép xây dựng, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "chi phí xin giấy phép xây dựng — ảnh 1" },
@@ -2780,7 +2780,7 @@ export const seoArticlesBatch5 = [
       "Nhà đã có mái thì mưa có ngại không? Ít ngại hơn lúc đang móng. Vẫn phải thoát nước sân và chống thấm đúng lúc.",
       "Thép gỉ có dùng tiếp không? Gỉ bề mặt phải xử lý theo hướng dẫn thi công, không lắp tiếp như thép mới nếu gỉ nặng.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với xây nhà mùa mưa có tốt không, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với xây nhà mùa mưa có tốt không, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "xây nhà mùa mưa có tốt không — ảnh 1" },
@@ -2812,7 +2812,7 @@ export const seoArticlesBatch5 = [
       "Thấm mái sau một mùa mưa thì sao? Gọi theo điều khoản chống thấm nếu còn hạn và lỗi thuộc việc đã thi công.",
       "Đổi nhà thầu hoàn thiện thì ai bảo hành? Mỗi người bảo hành phần mình làm. Cần ghi ranh giới đó khi tách thầu.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thời gian bảo hành công trình nhà ở, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thời gian bảo hành công trình nhà ở, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "thời gian bảo hành công trình nhà ở — ảnh 1" },
@@ -2844,7 +2844,7 @@ export const seoArticlesBatch5 = [
       "Nhà cũ có nên khảo sát kết cấu không? Nên, trước khi báo giá cải tạo hoặc xây mới một phần.",
       "Bao lâu thì khảo sát? Sau khi có địa chỉ và giấy hẹn vào nhà. Không báo sát giá qua ảnh mặt tiền.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thi công nhà phố Tân Bình, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thi công nhà phố Tân Bình, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/quan-7/q7-01-thumbnail.png"), alt: "thi công nhà phố Tân Bình — ảnh 1" },
@@ -2876,7 +2876,7 @@ export const seoArticlesBatch5 = [
       "Có nên nâng nền không? Nếu khu đã biết ngập hoặc đường sẽ nâng, nền nhà phải bàn trước, không nâng tùy ý lúc lát gạch.",
       "Biệt thự vườn ở đây có khác nhà phố không? Khác ở sân, hàng rào và thoát nước vườn. Vẫn phải xem nền.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thi công nhà phố Nhà Bè, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thi công nhà phố Nhà Bè, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/quan-7/q7-01-thumbnail.png"), alt: "thi công nhà phố Nhà Bè — ảnh 1" },
@@ -2908,7 +2908,7 @@ export const seoArticlesBatch5 = [
       "Có xây hết đất không? Không nếu phải chừa khoảng lùi và sân thoát nước. Xem chỉ giới từng lô.",
       "Nhà phố ở đây có cần cọc không? Từng lô. Không kết luận cả quận một kiểu móng.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thi công nhà phố Bình Tân, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thi công nhà phố Bình Tân, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/quan-7/q7-01-thumbnail.png"), alt: "thi công nhà phố Bình Tân — ảnh 1" },
@@ -2940,7 +2940,7 @@ export const seoArticlesBatch5 = [
       "Có giám sát từ xa được không? Ảnh tiến độ giúp theo dõi, nhưng nghiệm thu móng và chống thấm nên có mặt hoặc có biên bản rõ.",
       "Thời gian có dài hơn nội thành không? Dài hơn nếu vận chuyển khó hoặc mưa làm lầy lối vào. Phải ghi trong lịch.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thi công nhà phố Quận 12, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thi công nhà phố Quận 12, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/quan-7/q7-01-thumbnail.png"), alt: "thi công nhà phố Quận 12 — ảnh 1" },
@@ -2972,7 +2972,7 @@ export const seoArticlesBatch5 = [
       "Cải tạo có ồn không? Có. Cần báo nhà bên và có giờ thi công. Không đục xuyên tường chung.",
       "Có chỗ để container không? Thường không. Kế hoạch vật tư theo từng đợt nhỏ.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thi công nhà phố Phú Nhuận, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thi công nhà phố Phú Nhuận, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/quan-7/q7-01-thumbnail.png"), alt: "thi công nhà phố Phú Nhuận — ảnh 1" },
@@ -3004,7 +3004,7 @@ export const seoArticlesBatch5 = [
       "Ngõ nhỏ có đổ bê tông được không? Được nếu có phương án bơm hoặc trộn tại chỗ. Giá và tiến độ khác nhà mặt tiền.",
       "Có làm ban đêm không? Không nên dựa vào làm đêm trong khu dân cư. Xếp việc ồn vào giờ phù hợp và báo trước.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thi công nhà phố Quận 3, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thi công nhà phố Quận 3, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/quan-7/q7-01-thumbnail.png"), alt: "thi công nhà phố Quận 3 — ảnh 1" },
@@ -3036,7 +3036,7 @@ export const seoArticlesBatch5 = [
       "Bếp gia đình đặt đâu? Tầng trên hoặc sau quầy, có cửa riêng và ống hút không xả ra mặt tiền quán.",
       "Cần phép kinh doanh không? Việc xây nhà và việc đăng ký kinh doanh là hai thủ tục. Bản vẽ nhà không thay hồ sơ đăng ký ngành nghề.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thiết kế nhà phố kết hợp kinh doanh, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thiết kế nhà phố kết hợp kinh doanh, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-01-thumbnail.png"), alt: "thiết kế nhà phố kết hợp kinh doanh — ảnh 1" },
@@ -3068,7 +3068,7 @@ export const seoArticlesBatch5 = [
       "Có để xe không? Xe máy một góc nếu còn. Ô tô trong nhà ống đang kinh doanh thường hết chỗ khách.",
       "Bếp quán và bếp nhà có chung không? Không nên. Hai việc, hai đường thoát, hai cách chống cháy dầu mỡ.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà ống 3 tầng kết hợp kinh doanh, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà ống 3 tầng kết hợp kinh doanh, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-01-thumbnail.png"), alt: "nhà ống 3 tầng kết hợp kinh doanh — ảnh 1" },
@@ -3100,7 +3100,7 @@ export const seoArticlesBatch5 = [
       "Có làm lửng kho không? Làm nếu trần trệt đủ cao cho cả phía dưới và phía trên. Trần thấp thì bỏ lửng.",
       "Nền có nên nâng cao không? Cao hơn đường một bậc để nước ngoài không vào, nhưng vẫn phải có lối xe nếu cần xe trong nhà.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với nhà phố tầng 1 để kinh doanh, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với nhà phố tầng 1 để kinh doanh, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-01-thumbnail.png"), alt: "nhà phố tầng 1 để kinh doanh — ảnh 1" },
@@ -3132,7 +3132,7 @@ export const seoArticlesBatch5 = [
       "Móng băng khác móng cọc thế nào? Móng băng nằm nông, tải truyền qua đáy băng. Cọc đưa tải xuống lớp đất sâu hơn. Không thay nhau bằng cách gọi tên.",
       "Có xem nhà bên để làm giống không? Chỉ để tham khảo. Đất và số tầng của bạn mới là căn cứ.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với thi công móng băng nhà phố, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với thi công móng băng nhà phố, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-01-thumbnail.png"), alt: "thi công móng băng nhà phố — ảnh 1" },
@@ -3164,7 +3164,7 @@ export const seoArticlesBatch5 = [
       "Chủ nhà đổi ý thì sao? Làm phụ lục. Việc đã thi công rồi thì tính theo khối lượng đã làm.",
       "Cần giữ giấy gì? Hợp đồng, bản vẽ ký, dự toán, biên bản nghiệm thu từng đợt và biên bản bàn giao.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với hợp đồng thiết kế thi công trọn gói, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với hợp đồng thiết kế thi công trọn gói, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-01-thumbnail.png"), alt: "hợp đồng thiết kế thi công trọn gói — ảnh 1" },
@@ -3196,7 +3196,7 @@ export const seoArticlesBatch5 = [
       "Nên màu gì? Màu bền, gần với tường và lan can. Màu rất tối trên mặt nắng vừa nóng vừa dễ thấy bụi.",
       "Lắp trước hay sau sơn? Khung có thể lắp theo tiến độ hoàn thiện, chỉ silicone và sơn sát mép làm sau cho khỏi lem. Chốt trình tự với đội sơn.",
       { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với cửa nhôm kính mặt tiền nhà phố, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
+      "Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với cửa nhôm kính mặt tiền nhà phố, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-01-thumbnail.png"), alt: "cửa nhôm kính mặt tiền nhà phố — ảnh 1" },

@@ -9,7 +9,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế nhà phố mặt tiền 4m — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế nhà phố mặt tiền 4m", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế nhà phố mặt tiền 4m"],
-    excerpt: "Thiết kế nhà phố mặt tiền 4m tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế nhà phố mặt tiền 4m tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế nhà phố mặt tiền 4m là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế nhà phố mặt tiền 4m — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế nhà phố mặt tiền 4m trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -30,7 +30,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế nhà phố mặt tiền 4m hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế nhà phố mặt tiền 4m sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế nhà phố mặt tiền 4m sát thực tế.",
     ],
     gallery: [
       { src: m("upload/nha-pho/fanpage/fp-nha-sang-01-mat-tien.png"), alt: "thiết kế nhà phố mặt tiền 4m — ảnh 1" },
@@ -45,7 +45,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế nhà phố 1 trệt 1 lầu — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế nhà phố 1 trệt 1 lầu", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế nhà phố 1 trệt 1 lầu"],
-    excerpt: "Thiết kế nhà phố 1 trệt 1 lầu tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế nhà phố 1 trệt 1 lầu tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế nhà phố 1 trệt 1 lầu là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế nhà phố 1 trệt 1 lầu — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế nhà phố 1 trệt 1 lầu trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -66,7 +66,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế nhà phố 1 trệt 1 lầu hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế nhà phố 1 trệt 1 lầu sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế nhà phố 1 trệt 1 lầu sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "thiết kế nhà phố 1 trệt 1 lầu — ảnh 1" },
@@ -81,7 +81,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế nhà phố 3 tầng hiện đại — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế nhà phố 3 tầng hiện đại", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế nhà phố 3 tầng hiện đại"],
-    excerpt: "Thiết kế nhà phố 3 tầng hiện đại tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế nhà phố 3 tầng hiện đại tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế nhà phố 3 tầng hiện đại là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế nhà phố 3 tầng hiện đại — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế nhà phố 3 tầng hiện đại trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -102,7 +102,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế nhà phố 3 tầng hiện đại hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế nhà phố 3 tầng hiện đại sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế nhà phố 3 tầng hiện đại sát thực tế.",
     ],
     gallery: [
       { src: m("upload/nha-pho/fanpage/fp-nha-sang-01-mat-tien.png"), alt: "thiết kế nhà phố 3 tầng hiện đại — ảnh 1" },
@@ -117,7 +117,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế nhà phố tối ưu ánh sáng — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế nhà phố tối ưu ánh sáng", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế nhà phố tối ưu ánh sáng"],
-    excerpt: "Thiết kế nhà phố tối ưu ánh sáng tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế nhà phố tối ưu ánh sáng tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế nhà phố tối ưu ánh sáng là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế nhà phố tối ưu ánh sáng — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế nhà phố tối ưu ánh sáng trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -138,7 +138,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế nhà phố tối ưu ánh sáng hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế nhà phố tối ưu ánh sáng sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế nhà phố tối ưu ánh sáng sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "thiết kế nhà phố tối ưu ánh sáng — ảnh 1" },
@@ -153,7 +153,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế nhà ống hẹp — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế nhà ống hẹp", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế nhà ống hẹp"],
-    excerpt: "Thiết kế nhà ống hẹp tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế nhà ống hẹp tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế nhà ống hẹp là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế nhà ống hẹp — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế nhà ống hẹp trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -174,7 +174,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế nhà ống hẹp hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế nhà ống hẹp sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế nhà ống hẹp sát thực tế.",
     ],
     gallery: [
       { src: m("upload/nha-pho/fanpage/fp-nha-sang-01-mat-tien.png"), alt: "thiết kế nhà ống hẹp — ảnh 1" },
@@ -189,7 +189,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế nhà phố có gara — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế nhà phố có gara", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế nhà phố có gara"],
-    excerpt: "Thiết kế nhà phố có gara tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế nhà phố có gara tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế nhà phố có gara là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế nhà phố có gara — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế nhà phố có gara trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -210,7 +210,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế nhà phố có gara hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế nhà phố có gara sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế nhà phố có gara sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "thiết kế nhà phố có gara — ảnh 1" },
@@ -225,7 +225,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế nhà phố sân thượng — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế nhà phố sân thượng", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế nhà phố sân thượng"],
-    excerpt: "Thiết kế nhà phố sân thượng tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế nhà phố sân thượng tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế nhà phố sân thượng là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế nhà phố sân thượng — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế nhà phố sân thượng trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -246,7 +246,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế nhà phố sân thượng hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế nhà phố sân thượng sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế nhà phố sân thượng sát thực tế.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "thiết kế nhà phố sân thượng — ảnh 1" },
@@ -261,7 +261,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế nhà phố thông tầng — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế nhà phố thông tầng", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế nhà phố thông tầng"],
-    excerpt: "Thiết kế nhà phố thông tầng tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế nhà phố thông tầng tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế nhà phố thông tầng là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế nhà phố thông tầng — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế nhà phố thông tầng trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -282,7 +282,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế nhà phố thông tầng hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế nhà phố thông tầng sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế nhà phố thông tầng sát thực tế.",
     ],
     gallery: [
       { src: m("upload/nha-pho/fanpage/fp-nha-sang-01-mat-tien.png"), alt: "thiết kế nhà phố thông tầng — ảnh 1" },
@@ -297,7 +297,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Đơn vị thiết kế nhà phố uy tín — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["đơn vị thiết kế nhà phố uy tín", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn đơn vị thiết kế nhà phố uy tín"],
-    excerpt: "Đơn vị thiết kế nhà phố uy tín tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Đơn vị thiết kế nhà phố uy tín tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Đơn vị thiết kế nhà phố uy tín là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về đơn vị thiết kế nhà phố uy tín — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về đơn vị thiết kế nhà phố uy tín trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -318,7 +318,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, đơn vị thiết kế nhà phố uy tín hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn đơn vị thiết kế nhà phố uy tín sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn đơn vị thiết kế nhà phố uy tín sát thực tế.",
     ],
     gallery: [
       { src: m("upload/1t2l/1t2l-01-thumbnail.png"), alt: "đơn vị thiết kế nhà phố uy tín — ảnh 1" },
@@ -333,7 +333,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế nhà phố trọn gói — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế nhà phố trọn gói", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế nhà phố trọn gói"],
-    excerpt: "Thiết kế nhà phố trọn gói tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế nhà phố trọn gói tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế nhà phố trọn gói là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế nhà phố trọn gói — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế nhà phố trọn gói trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -354,7 +354,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế nhà phố trọn gói hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế nhà phố trọn gói sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế nhà phố trọn gói sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "thiết kế nhà phố trọn gói — ảnh 1" },
@@ -369,7 +369,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Phí thiết kế nhà phố bao nhiêu — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["phí thiết kế nhà phố bao nhiêu", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn phí thiết kế nhà phố bao nhiêu"],
-    excerpt: "Phí thiết kế nhà phố bao nhiêu tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Phí thiết kế nhà phố bao nhiêu tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Phí thiết kế nhà phố bao nhiêu là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về phí thiết kế nhà phố bao nhiêu — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về phí thiết kế nhà phố bao nhiêu trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -390,7 +390,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, phí thiết kế nhà phố bao nhiêu hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn phí thiết kế nhà phố bao nhiêu sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn phí thiết kế nhà phố bao nhiêu sát thực tế.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "phí thiết kế nhà phố bao nhiêu — ảnh 1" },
@@ -405,7 +405,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế nhà phố theo ngân sách — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế nhà phố theo ngân sách", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế nhà phố theo ngân sách"],
-    excerpt: "Thiết kế nhà phố theo ngân sách tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế nhà phố theo ngân sách tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế nhà phố theo ngân sách là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế nhà phố theo ngân sách — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế nhà phố theo ngân sách trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -426,7 +426,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế nhà phố theo ngân sách hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế nhà phố theo ngân sách sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế nhà phố theo ngân sách sát thực tế.",
     ],
     gallery: [
       { src: m("upload/nha-pho/fanpage/fp-nha-sang-01-mat-tien.png"), alt: "thiết kế nhà phố theo ngân sách — ảnh 1" },
@@ -441,7 +441,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Bản vẽ nhà phố chi tiết — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["bản vẽ nhà phố chi tiết", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn bản vẽ nhà phố chi tiết"],
-    excerpt: "Bản vẽ nhà phố chi tiết tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Bản vẽ nhà phố chi tiết tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Bản vẽ nhà phố chi tiết là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về bản vẽ nhà phố chi tiết — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về bản vẽ nhà phố chi tiết trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -462,7 +462,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, bản vẽ nhà phố chi tiết hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn bản vẽ nhà phố chi tiết sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn bản vẽ nhà phố chi tiết sát thực tế.",
     ],
     gallery: [
       { src: m("upload/1t2l/1t2l-01-thumbnail.png"), alt: "bản vẽ nhà phố chi tiết — ảnh 1" },
@@ -477,7 +477,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế nội thất nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế nội thất nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế nội thất nhà phố"],
-    excerpt: "Thiết kế nội thất nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế nội thất nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế nội thất nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế nội thất nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế nội thất nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -498,7 +498,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế nội thất nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế nội thất nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế nội thất nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "thiết kế nội thất nhà phố — ảnh 1" },
@@ -513,7 +513,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Phối cảnh 3D nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["phối cảnh 3D nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn phối cảnh 3D nhà phố"],
-    excerpt: "Phối cảnh 3D nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Phối cảnh 3D nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Phối cảnh 3D nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về phối cảnh 3D nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về phối cảnh 3D nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -534,7 +534,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, phối cảnh 3D nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn phối cảnh 3D nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn phối cảnh 3D nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "phối cảnh 3D nhà phố — ảnh 1" },
@@ -549,7 +549,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Xây nhà phố phần thô — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["xây nhà phố phần thô", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn xây nhà phố phần thô"],
-    excerpt: "Xây nhà phố phần thô tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Xây nhà phố phần thô tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Xây nhà phố phần thô là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về xây nhà phố phần thô — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về xây nhà phố phần thô trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -570,7 +570,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, xây nhà phố phần thô hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn xây nhà phố phần thô sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn xây nhà phố phần thô sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-02-thi-cong.png"), alt: "xây nhà phố phần thô — ảnh 1" },
@@ -585,7 +585,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Xây nhà phố hoàn thiện — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["xây nhà phố hoàn thiện", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn xây nhà phố hoàn thiện"],
-    excerpt: "Xây nhà phố hoàn thiện tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Xây nhà phố hoàn thiện tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Xây nhà phố hoàn thiện là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về xây nhà phố hoàn thiện — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về xây nhà phố hoàn thiện trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -606,7 +606,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, xây nhà phố hoàn thiện hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn xây nhà phố hoàn thiện sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn xây nhà phố hoàn thiện sát thực tế.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "xây nhà phố hoàn thiện — ảnh 1" },
@@ -621,7 +621,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thi công nhà phố đúng tiến độ — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thi công nhà phố đúng tiến độ", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thi công nhà phố đúng tiến độ"],
-    excerpt: "Thi công nhà phố đúng tiến độ tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thi công nhà phố đúng tiến độ tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thi công nhà phố đúng tiến độ là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thi công nhà phố đúng tiến độ — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thi công nhà phố đúng tiến độ trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -642,7 +642,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thi công nhà phố đúng tiến độ hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thi công nhà phố đúng tiến độ sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thi công nhà phố đúng tiến độ sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-01-thumbnail.png"), alt: "thi công nhà phố đúng tiến độ — ảnh 1" },
@@ -657,7 +657,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Đơn vị thi công nhà phố TP.HCM — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["đơn vị thi công nhà phố TP.HCM", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn đơn vị thi công nhà phố TP.HCM"],
-    excerpt: "Đơn vị thi công nhà phố TP.HCM tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Đơn vị thi công nhà phố TP.HCM tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Đơn vị thi công nhà phố TP.HCM là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về đơn vị thi công nhà phố TP.HCM — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về đơn vị thi công nhà phố TP.HCM trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -678,7 +678,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, đơn vị thi công nhà phố TP.HCM hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn đơn vị thi công nhà phố TP.HCM sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn đơn vị thi công nhà phố TP.HCM sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-02-thi-cong.png"), alt: "đơn vị thi công nhà phố TP.HCM — ảnh 1" },
@@ -693,7 +693,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Xây nhà phố giá minh bạch — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["xây nhà phố giá minh bạch", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn xây nhà phố giá minh bạch"],
-    excerpt: "Xây nhà phố giá minh bạch tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Xây nhà phố giá minh bạch tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Xây nhà phố giá minh bạch là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về xây nhà phố giá minh bạch — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về xây nhà phố giá minh bạch trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -714,7 +714,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, xây nhà phố giá minh bạch hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn xây nhà phố giá minh bạch sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn xây nhà phố giá minh bạch sát thực tế.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "xây nhà phố giá minh bạch — ảnh 1" },
@@ -729,7 +729,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thi công nhà phố Quận 8 — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thi công nhà phố Quận 8", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thi công nhà phố Quận 8"],
-    excerpt: "Thi công nhà phố Quận 8 tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thi công nhà phố Quận 8 tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thi công nhà phố Quận 8 là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thi công nhà phố Quận 8 — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành. Khu vực TP.HCM có đặc thù hẻm sâu, nhà liền kề và nền đất đa dạng — cần khảo sát thực địa trước khi chốt phương án.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thi công nhà phố Quận 8 trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -750,7 +750,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thi công nhà phố Quận 8 hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thi công nhà phố Quận 8 sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thi công nhà phố Quận 8 sát thực tế.",
     ],
     gallery: [
       { src: m("upload/quan-binh-thanh/qbt-01-thumbnail.png"), alt: "thi công nhà phố Quận 8 — ảnh 1" },
@@ -765,7 +765,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thi công nhà phố Hóc Môn — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thi công nhà phố Hóc Môn", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thi công nhà phố Hóc Môn"],
-    excerpt: "Thi công nhà phố Hóc Môn tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thi công nhà phố Hóc Môn tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thi công nhà phố Hóc Môn là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thi công nhà phố Hóc Môn — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành. Khu vực TP.HCM có đặc thù hẻm sâu, nhà liền kề và nền đất đa dạng — cần khảo sát thực địa trước khi chốt phương án.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thi công nhà phố Hóc Môn trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -786,7 +786,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thi công nhà phố Hóc Môn hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thi công nhà phố Hóc Môn sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thi công nhà phố Hóc Môn sát thực tế.",
     ],
     gallery: [
       { src: m("upload/quan-7/q7-01-thumbnail.png"), alt: "thi công nhà phố Hóc Môn — ảnh 1" },
@@ -801,7 +801,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thi công nhà phố Củ Chi — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thi công nhà phố Củ Chi", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thi công nhà phố Củ Chi"],
-    excerpt: "Thi công nhà phố Củ Chi tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thi công nhà phố Củ Chi tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thi công nhà phố Củ Chi là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thi công nhà phố Củ Chi — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành. Khu vực TP.HCM có đặc thù hẻm sâu, nhà liền kề và nền đất đa dạng — cần khảo sát thực địa trước khi chốt phương án.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thi công nhà phố Củ Chi trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -822,7 +822,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thi công nhà phố Củ Chi hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thi công nhà phố Củ Chi sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thi công nhà phố Củ Chi sát thực tế.",
     ],
     gallery: [
       { src: m("upload/quan-binh-thanh/qbt-01-thumbnail.png"), alt: "thi công nhà phố Củ Chi — ảnh 1" },
@@ -837,7 +837,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thi công nhà phố Bình Chánh — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thi công nhà phố Bình Chánh", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thi công nhà phố Bình Chánh"],
-    excerpt: "Thi công nhà phố Bình Chánh tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thi công nhà phố Bình Chánh tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thi công nhà phố Bình Chánh là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thi công nhà phố Bình Chánh — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành. Khu vực TP.HCM có đặc thù hẻm sâu, nhà liền kề và nền đất đa dạng — cần khảo sát thực địa trước khi chốt phương án.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thi công nhà phố Bình Chánh trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -858,7 +858,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thi công nhà phố Bình Chánh hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thi công nhà phố Bình Chánh sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thi công nhà phố Bình Chánh sát thực tế.",
     ],
     gallery: [
       { src: m("upload/quan-1/q1-01-thumbnail.png"), alt: "thi công nhà phố Bình Chánh — ảnh 1" },
@@ -873,7 +873,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Xây nhà phố 3 tầng — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["xây nhà phố 3 tầng", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn xây nhà phố 3 tầng"],
-    excerpt: "Xây nhà phố 3 tầng tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Xây nhà phố 3 tầng tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Xây nhà phố 3 tầng là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về xây nhà phố 3 tầng — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về xây nhà phố 3 tầng trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -894,7 +894,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, xây nhà phố 3 tầng hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn xây nhà phố 3 tầng sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn xây nhà phố 3 tầng sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-01-thumbnail.png"), alt: "xây nhà phố 3 tầng — ảnh 1" },
@@ -909,7 +909,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Xây nhà 1 trệt 2 lầu — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["xây nhà 1 trệt 2 lầu", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn xây nhà 1 trệt 2 lầu"],
-    excerpt: "Xây nhà 1 trệt 2 lầu tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Xây nhà 1 trệt 2 lầu tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Xây nhà 1 trệt 2 lầu là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về xây nhà 1 trệt 2 lầu — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về xây nhà 1 trệt 2 lầu trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -930,7 +930,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, xây nhà 1 trệt 2 lầu hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn xây nhà 1 trệt 2 lầu sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn xây nhà 1 trệt 2 lầu sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-02-thi-cong.png"), alt: "xây nhà 1 trệt 2 lầu — ảnh 1" },
@@ -945,7 +945,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Giám sát thi công nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["giám sát thi công nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn giám sát thi công nhà phố"],
-    excerpt: "Giám sát thi công nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Giám sát thi công nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Giám sát thi công nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về giám sát thi công nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về giám sát thi công nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -966,7 +966,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, giám sát thi công nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn giám sát thi công nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn giám sát thi công nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "giám sát thi công nhà phố — ảnh 1" },
@@ -981,7 +981,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Hợp đồng thi công nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["hợp đồng thi công nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn hợp đồng thi công nhà phố"],
-    excerpt: "Hợp đồng thi công nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Hợp đồng thi công nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Hợp đồng thi công nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về hợp đồng thi công nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về hợp đồng thi công nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1002,7 +1002,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, hợp đồng thi công nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn hợp đồng thi công nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn hợp đồng thi công nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-01-thumbnail.png"), alt: "hợp đồng thi công nhà phố — ảnh 1" },
@@ -1017,7 +1017,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Quy trình thi công nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["quy trình thi công nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn quy trình thi công nhà phố"],
-    excerpt: "Quy trình thi công nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Quy trình thi công nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Quy trình thi công nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về quy trình thi công nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về quy trình thi công nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1038,7 +1038,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, quy trình thi công nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn quy trình thi công nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn quy trình thi công nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-02-thi-cong.png"), alt: "quy trình thi công nhà phố — ảnh 1" },
@@ -1053,7 +1053,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thi công kết cấu nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thi công kết cấu nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thi công kết cấu nhà phố"],
-    excerpt: "Thi công kết cấu nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thi công kết cấu nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thi công kết cấu nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thi công kết cấu nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thi công kết cấu nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1074,7 +1074,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thi công kết cấu nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thi công kết cấu nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thi công kết cấu nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "thi công kết cấu nhà phố — ảnh 1" },
@@ -1089,7 +1089,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thi công điện nước nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thi công điện nước nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thi công điện nước nhà phố"],
-    excerpt: "Thi công điện nước nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thi công điện nước nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thi công điện nước nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thi công điện nước nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thi công điện nước nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1110,7 +1110,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thi công điện nước nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thi công điện nước nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thi công điện nước nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-01-thumbnail.png"), alt: "thi công điện nước nhà phố — ảnh 1" },
@@ -1125,7 +1125,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Bàn giao nhà phố trọn gói — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["bàn giao nhà phố trọn gói", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn bàn giao nhà phố trọn gói"],
-    excerpt: "Bàn giao nhà phố trọn gói tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Bàn giao nhà phố trọn gói tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Bàn giao nhà phố trọn gói là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về bàn giao nhà phố trọn gói — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về bàn giao nhà phố trọn gói trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1146,7 +1146,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, bàn giao nhà phố trọn gói hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn bàn giao nhà phố trọn gói sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn bàn giao nhà phố trọn gói sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-02-thi-cong.png"), alt: "bàn giao nhà phố trọn gói — ảnh 1" },
@@ -1161,7 +1161,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Báo giá nhà phố hoàn thiện — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["báo giá nhà phố hoàn thiện", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn báo giá nhà phố hoàn thiện"],
-    excerpt: "Báo giá nhà phố hoàn thiện tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Báo giá nhà phố hoàn thiện tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Báo giá nhà phố hoàn thiện là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về báo giá nhà phố hoàn thiện — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về báo giá nhà phố hoàn thiện trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1182,7 +1182,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, báo giá nhà phố hoàn thiện hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn báo giá nhà phố hoàn thiện sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn báo giá nhà phố hoàn thiện sát thực tế.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-06-vat-tu-du-toan.png"), alt: "báo giá nhà phố hoàn thiện — ảnh 1" },
@@ -1197,7 +1197,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Chi phí xây nhà phố 1 trệt 1 lầu — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["chi phí xây nhà phố 1 trệt 1 lầu", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn chi phí xây nhà phố 1 trệt 1 lầu"],
-    excerpt: "Chi phí xây nhà phố 1 trệt 1 lầu tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Chi phí xây nhà phố 1 trệt 1 lầu tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Chi phí xây nhà phố 1 trệt 1 lầu là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về chi phí xây nhà phố 1 trệt 1 lầu — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về chi phí xây nhà phố 1 trệt 1 lầu trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1218,7 +1218,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, chi phí xây nhà phố 1 trệt 1 lầu hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn chi phí xây nhà phố 1 trệt 1 lầu sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn chi phí xây nhà phố 1 trệt 1 lầu sát thực tế.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "chi phí xây nhà phố 1 trệt 1 lầu — ảnh 1" },
@@ -1233,7 +1233,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Chi phí xây nhà phố 3 tầng — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["chi phí xây nhà phố 3 tầng", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn chi phí xây nhà phố 3 tầng"],
-    excerpt: "Chi phí xây nhà phố 3 tầng tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Chi phí xây nhà phố 3 tầng tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Chi phí xây nhà phố 3 tầng là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về chi phí xây nhà phố 3 tầng — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về chi phí xây nhà phố 3 tầng trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1254,7 +1254,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, chi phí xây nhà phố 3 tầng hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn chi phí xây nhà phố 3 tầng sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn chi phí xây nhà phố 3 tầng sát thực tế.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-06-vat-tu-du-toan.png"), alt: "chi phí xây nhà phố 3 tầng — ảnh 1" },
@@ -1269,7 +1269,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Báo giá thiết kế nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["báo giá thiết kế nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn báo giá thiết kế nhà phố"],
-    excerpt: "Báo giá thiết kế nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Báo giá thiết kế nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Báo giá thiết kế nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về báo giá thiết kế nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về báo giá thiết kế nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1290,7 +1290,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, báo giá thiết kế nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn báo giá thiết kế nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn báo giá thiết kế nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/don-gia-m2/dgm2-01-thumbnail.png"), alt: "báo giá thiết kế nhà phố — ảnh 1" },
@@ -1305,7 +1305,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Báo giá thi công nội thất nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["báo giá thi công nội thất nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn báo giá thi công nội thất nhà phố"],
-    excerpt: "Báo giá thi công nội thất nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Báo giá thi công nội thất nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Báo giá thi công nội thất nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về báo giá thi công nội thất nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về báo giá thi công nội thất nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1326,7 +1326,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, báo giá thi công nội thất nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn báo giá thi công nội thất nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn báo giá thi công nội thất nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "báo giá thi công nội thất nhà phố — ảnh 1" },
@@ -1341,7 +1341,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Dự toán xây nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["dự toán xây nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn dự toán xây nhà phố"],
-    excerpt: "Dự toán xây nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Dự toán xây nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Dự toán xây nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về dự toán xây nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về dự toán xây nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1362,7 +1362,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, dự toán xây nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn dự toán xây nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn dự toán xây nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-06-vat-tu-du-toan.png"), alt: "dự toán xây nhà phố — ảnh 1" },
@@ -1377,7 +1377,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Xây nhà phố hết bao nhiêu tiền — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["xây nhà phố hết bao nhiêu tiền", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn xây nhà phố hết bao nhiêu tiền"],
-    excerpt: "Xây nhà phố hết bao nhiêu tiền tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Xây nhà phố hết bao nhiêu tiền tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Xây nhà phố hết bao nhiêu tiền là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về xây nhà phố hết bao nhiêu tiền — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về xây nhà phố hết bao nhiêu tiền trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1398,7 +1398,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, xây nhà phố hết bao nhiêu tiền hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn xây nhà phố hết bao nhiêu tiền sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn xây nhà phố hết bao nhiêu tiền sát thực tế.",
     ],
     gallery: [
       { src: m("upload/don-gia-m2/dgm2-01-thumbnail.png"), alt: "xây nhà phố hết bao nhiêu tiền — ảnh 1" },
@@ -1413,7 +1413,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Báo giá sửa nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["báo giá sửa nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn báo giá sửa nhà phố"],
-    excerpt: "Báo giá sửa nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Báo giá sửa nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Báo giá sửa nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về báo giá sửa nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về báo giá sửa nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1434,7 +1434,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, báo giá sửa nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn báo giá sửa nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn báo giá sửa nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "báo giá sửa nhà phố — ảnh 1" },
@@ -1449,7 +1449,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Bảng giá xây dựng nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["bảng giá xây dựng nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn bảng giá xây dựng nhà phố"],
-    excerpt: "Bảng giá xây dựng nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Bảng giá xây dựng nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Bảng giá xây dựng nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về bảng giá xây dựng nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về bảng giá xây dựng nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1470,7 +1470,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, bảng giá xây dựng nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn bảng giá xây dựng nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn bảng giá xây dựng nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-06-vat-tu-du-toan.png"), alt: "bảng giá xây dựng nhà phố — ảnh 1" },
@@ -1485,7 +1485,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Báo giá cải tạo nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["báo giá cải tạo nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn báo giá cải tạo nhà phố"],
-    excerpt: "Báo giá cải tạo nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Báo giá cải tạo nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Báo giá cải tạo nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về báo giá cải tạo nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về báo giá cải tạo nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1506,7 +1506,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, báo giá cải tạo nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn báo giá cải tạo nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn báo giá cải tạo nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/don-gia-m2/dgm2-01-thumbnail.png"), alt: "báo giá cải tạo nhà phố — ảnh 1" },
@@ -1521,7 +1521,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Báo giá nâng tầng nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["báo giá nâng tầng nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn báo giá nâng tầng nhà phố"],
-    excerpt: "Báo giá nâng tầng nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Báo giá nâng tầng nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Báo giá nâng tầng nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về báo giá nâng tầng nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về báo giá nâng tầng nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1542,7 +1542,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, báo giá nâng tầng nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn báo giá nâng tầng nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn báo giá nâng tầng nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "báo giá nâng tầng nhà phố — ảnh 1" },
@@ -1557,7 +1557,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Tư vấn báo giá xây nhà miễn phí — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["tư vấn báo giá xây nhà miễn phí", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn tư vấn báo giá xây nhà miễn phí"],
-    excerpt: "Tư vấn báo giá xây nhà miễn phí tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Tư vấn báo giá xây nhà miễn phí tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Tư vấn báo giá xây nhà miễn phí là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về tư vấn báo giá xây nhà miễn phí — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về tư vấn báo giá xây nhà miễn phí trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1578,7 +1578,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, tư vấn báo giá xây nhà miễn phí hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn tư vấn báo giá xây nhà miễn phí sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn tư vấn báo giá xây nhà miễn phí sát thực tế.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-06-vat-tu-du-toan.png"), alt: "tư vấn báo giá xây nhà miễn phí — ảnh 1" },
@@ -1593,7 +1593,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Cải tạo mặt tiền nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["cải tạo mặt tiền nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn cải tạo mặt tiền nhà phố"],
-    excerpt: "Cải tạo mặt tiền nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Cải tạo mặt tiền nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Cải tạo mặt tiền nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về cải tạo mặt tiền nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về cải tạo mặt tiền nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1614,7 +1614,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, cải tạo mặt tiền nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn cải tạo mặt tiền nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn cải tạo mặt tiền nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/sua-chua-tron-goi/sc-01-thumbnail.png"), alt: "cải tạo mặt tiền nhà phố — ảnh 1" },
@@ -1629,7 +1629,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Cải tạo nhà phố tối ánh sáng — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["cải tạo nhà phố tối ánh sáng", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn cải tạo nhà phố tối ánh sáng"],
-    excerpt: "Cải tạo nhà phố tối ánh sáng tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Cải tạo nhà phố tối ánh sáng tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Cải tạo nhà phố tối ánh sáng là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về cải tạo nhà phố tối ánh sáng — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về cải tạo nhà phố tối ánh sáng trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1650,7 +1650,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, cải tạo nhà phố tối ánh sáng hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn cải tạo nhà phố tối ánh sáng sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn cải tạo nhà phố tối ánh sáng sát thực tế.",
     ],
     gallery: [
       { src: m("upload/cai-tao/ct-02-ben-trong.png"), alt: "cải tạo nhà phố tối ánh sáng — ảnh 1" },
@@ -1665,7 +1665,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Cải tạo nội thất nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["cải tạo nội thất nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn cải tạo nội thất nhà phố"],
-    excerpt: "Cải tạo nội thất nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Cải tạo nội thất nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Cải tạo nội thất nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về cải tạo nội thất nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về cải tạo nội thất nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1686,7 +1686,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, cải tạo nội thất nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn cải tạo nội thất nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn cải tạo nội thất nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/sua-chua-tron-goi/sc-01-thumbnail.png"), alt: "cải tạo nội thất nhà phố — ảnh 1" },
@@ -1701,7 +1701,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Sửa chữa nhà phố Quận 7 — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["sửa chữa nhà phố Quận 7", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn sửa chữa nhà phố Quận 7"],
-    excerpt: "Sửa chữa nhà phố Quận 7 tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Sửa chữa nhà phố Quận 7 tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Sửa chữa nhà phố Quận 7 là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về sửa chữa nhà phố Quận 7 — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành. Khu vực TP.HCM có đặc thù hẻm sâu, nhà liền kề và nền đất đa dạng — cần khảo sát thực địa trước khi chốt phương án.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về sửa chữa nhà phố Quận 7 trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1722,7 +1722,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, sửa chữa nhà phố Quận 7 hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn sửa chữa nhà phố Quận 7 sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn sửa chữa nhà phố Quận 7 sát thực tế.",
     ],
     gallery: [
       { src: m("upload/quan-7/q7-01-thumbnail.png"), alt: "sửa chữa nhà phố Quận 7 — ảnh 1" },
@@ -1737,7 +1737,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Cải tạo nhà ống hẹp — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["cải tạo nhà ống hẹp", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn cải tạo nhà ống hẹp"],
-    excerpt: "Cải tạo nhà ống hẹp tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Cải tạo nhà ống hẹp tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Cải tạo nhà ống hẹp là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về cải tạo nhà ống hẹp — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về cải tạo nhà ống hẹp trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1758,7 +1758,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, cải tạo nhà ống hẹp hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn cải tạo nhà ống hẹp sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn cải tạo nhà ống hẹp sát thực tế.",
     ],
     gallery: [
       { src: m("upload/cai-tao/ct-02-ben-trong.png"), alt: "cải tạo nhà ống hẹp — ảnh 1" },
@@ -1773,7 +1773,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Nâng cấp nhà phố hiện đại — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["nâng cấp nhà phố hiện đại", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn nâng cấp nhà phố hiện đại"],
-    excerpt: "Nâng cấp nhà phố hiện đại tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Nâng cấp nhà phố hiện đại tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Nâng cấp nhà phố hiện đại là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về nâng cấp nhà phố hiện đại — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về nâng cấp nhà phố hiện đại trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1794,7 +1794,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, nâng cấp nhà phố hiện đại hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn nâng cấp nhà phố hiện đại sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn nâng cấp nhà phố hiện đại sát thực tế.",
     ],
     gallery: [
       { src: m("upload/sua-chua-tron-goi/sc-01-thumbnail.png"), alt: "nâng cấp nhà phố hiện đại — ảnh 1" },
@@ -1809,7 +1809,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Cải tạo nhà phố không phá dỡ nhiều — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["cải tạo nhà phố không phá dỡ nhiều", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn cải tạo nhà phố không phá dỡ nhiều"],
-    excerpt: "Cải tạo nhà phố không phá dỡ nhiều tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Cải tạo nhà phố không phá dỡ nhiều tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Cải tạo nhà phố không phá dỡ nhiều là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về cải tạo nhà phố không phá dỡ nhiều — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về cải tạo nhà phố không phá dỡ nhiều trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1830,7 +1830,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, cải tạo nhà phố không phá dỡ nhiều hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn cải tạo nhà phố không phá dỡ nhiều sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn cải tạo nhà phố không phá dỡ nhiều sát thực tế.",
     ],
     gallery: [
       { src: m("upload/cai-tao/ct-01-thumbnail.png"), alt: "cải tạo nhà phố không phá dỡ nhiều — ảnh 1" },
@@ -1845,7 +1845,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Sửa nhà vừa ở vừa thi công — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["sửa nhà vừa ở vừa thi công", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn sửa nhà vừa ở vừa thi công"],
-    excerpt: "Sửa nhà vừa ở vừa thi công tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Sửa nhà vừa ở vừa thi công tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Sửa nhà vừa ở vừa thi công là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về sửa nhà vừa ở vừa thi công — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về sửa nhà vừa ở vừa thi công trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1866,7 +1866,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, sửa nhà vừa ở vừa thi công hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn sửa nhà vừa ở vừa thi công sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn sửa nhà vừa ở vừa thi công sát thực tế.",
     ],
     gallery: [
       { src: m("upload/cai-tao/ct-02-ben-trong.png"), alt: "sửa nhà vừa ở vừa thi công — ảnh 1" },
@@ -1881,7 +1881,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Cải tạo bếp nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["cải tạo bếp nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn cải tạo bếp nhà phố"],
-    excerpt: "Cải tạo bếp nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Cải tạo bếp nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Cải tạo bếp nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về cải tạo bếp nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về cải tạo bếp nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1902,7 +1902,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, cải tạo bếp nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn cải tạo bếp nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn cải tạo bếp nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/sua-chua-tron-goi/sc-01-thumbnail.png"), alt: "cải tạo bếp nhà phố — ảnh 1" },
@@ -1917,7 +1917,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Cải tạo phòng ngủ nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["cải tạo phòng ngủ nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn cải tạo phòng ngủ nhà phố"],
-    excerpt: "Cải tạo phòng ngủ nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Cải tạo phòng ngủ nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Cải tạo phòng ngủ nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về cải tạo phòng ngủ nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về cải tạo phòng ngủ nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1938,7 +1938,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, cải tạo phòng ngủ nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn cải tạo phòng ngủ nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn cải tạo phòng ngủ nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/cai-tao/ct-01-thumbnail.png"), alt: "cải tạo phòng ngủ nhà phố — ảnh 1" },
@@ -1953,7 +1953,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Dịch vụ cải tạo nhà uy tín TP.HCM — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["dịch vụ cải tạo nhà uy tín TP.HCM", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn dịch vụ cải tạo nhà uy tín TP.HCM"],
-    excerpt: "Dịch vụ cải tạo nhà uy tín TP.HCM tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Dịch vụ cải tạo nhà uy tín TP.HCM tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Dịch vụ cải tạo nhà uy tín TP.HCM là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về dịch vụ cải tạo nhà uy tín TP.HCM — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về dịch vụ cải tạo nhà uy tín TP.HCM trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -1974,7 +1974,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, dịch vụ cải tạo nhà uy tín TP.HCM hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn dịch vụ cải tạo nhà uy tín TP.HCM sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn dịch vụ cải tạo nhà uy tín TP.HCM sát thực tế.",
     ],
     gallery: [
       { src: m("upload/cai-tao/ct-02-ben-trong.png"), alt: "dịch vụ cải tạo nhà uy tín TP.HCM — ảnh 1" },
@@ -1989,7 +1989,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế nhà phố TP.HCM — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế nhà phố TP.HCM", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế nhà phố TP.HCM"],
-    excerpt: "Thiết kế nhà phố TP.HCM tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế nhà phố TP.HCM tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế nhà phố TP.HCM là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế nhà phố TP.HCM — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế nhà phố TP.HCM trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2010,7 +2010,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế nhà phố TP.HCM hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế nhà phố TP.HCM sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế nhà phố TP.HCM sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "thiết kế nhà phố TP.HCM — ảnh 1" },
@@ -2025,7 +2025,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Xây nhà phố Hồ Chí Minh — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["xây nhà phố Hồ Chí Minh", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn xây nhà phố Hồ Chí Minh"],
-    excerpt: "Xây nhà phố Hồ Chí Minh tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Xây nhà phố Hồ Chí Minh tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Xây nhà phố Hồ Chí Minh là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về xây nhà phố Hồ Chí Minh — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về xây nhà phố Hồ Chí Minh trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2046,7 +2046,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, xây nhà phố Hồ Chí Minh hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn xây nhà phố Hồ Chí Minh sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn xây nhà phố Hồ Chí Minh sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-01-thumbnail.png"), alt: "xây nhà phố Hồ Chí Minh — ảnh 1" },
@@ -2061,7 +2061,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Kiến trúc sư nhà phố TP.HCM — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["kiến trúc sư nhà phố TP.HCM", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn kiến trúc sư nhà phố TP.HCM"],
-    excerpt: "Kiến trúc sư nhà phố TP.HCM tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Kiến trúc sư nhà phố TP.HCM tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Kiến trúc sư nhà phố TP.HCM là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về kiến trúc sư nhà phố TP.HCM — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về kiến trúc sư nhà phố TP.HCM trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2082,7 +2082,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, kiến trúc sư nhà phố TP.HCM hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn kiến trúc sư nhà phố TP.HCM sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn kiến trúc sư nhà phố TP.HCM sát thực tế.",
     ],
     gallery: [
       { src: m("upload/nha-pho/fanpage/fp-nha-sang-01-mat-tien.png"), alt: "kiến trúc sư nhà phố TP.HCM — ảnh 1" },
@@ -2097,7 +2097,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Công ty xây nhà phố uy tín — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["công ty xây nhà phố uy tín", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn công ty xây nhà phố uy tín"],
-    excerpt: "Công ty xây nhà phố uy tín tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Công ty xây nhà phố uy tín tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Công ty xây nhà phố uy tín là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về công ty xây nhà phố uy tín — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về công ty xây nhà phố uy tín trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2118,7 +2118,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, công ty xây nhà phố uy tín hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn công ty xây nhà phố uy tín sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn công ty xây nhà phố uy tín sát thực tế.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "công ty xây nhà phố uy tín — ảnh 1" },
@@ -2133,7 +2133,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Minh Phú Building — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["Minh Phú Building", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn Minh Phú Building"],
-    excerpt: "Minh Phú Building tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Minh Phú Building tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Minh Phú Building là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về Minh Phú Building — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về Minh Phú Building trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2154,7 +2154,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, Minh Phú Building hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn Minh Phú Building sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn Minh Phú Building sát thực tế.",
     ],
     gallery: [
       { src: m("upload/bao-gia/bao-gia-01-thumbnail-mat-tien.png"), alt: "Minh Phú Building — ảnh 1" },
@@ -2169,7 +2169,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Kiến trúc Minh Phú — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["Kiến trúc Minh Phú", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn Kiến trúc Minh Phú"],
-    excerpt: "Kiến trúc Minh Phú tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Kiến trúc Minh Phú tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Kiến trúc Minh Phú là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về Kiến trúc Minh Phú — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về Kiến trúc Minh Phú trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2190,7 +2190,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, Kiến trúc Minh Phú hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn Kiến trúc Minh Phú sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn Kiến trúc Minh Phú sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tu-van/tv-01-thumbnail.png"), alt: "Kiến trúc Minh Phú — ảnh 1" },
@@ -2205,7 +2205,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế thi công nhà phố Minh Phú — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế thi công nhà phố Minh Phú", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế thi công nhà phố Minh Phú"],
-    excerpt: "Thiết kế thi công nhà phố Minh Phú tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế thi công nhà phố Minh Phú tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế thi công nhà phố Minh Phú là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế thi công nhà phố Minh Phú — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế thi công nhà phố Minh Phú trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2226,7 +2226,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế thi công nhà phố Minh Phú hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế thi công nhà phố Minh Phú sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế thi công nhà phố Minh Phú sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-03-ban-giao.png"), alt: "thiết kế thi công nhà phố Minh Phú — ảnh 1" },
@@ -2241,7 +2241,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Xây nhà phố gần Quận 7 — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["xây nhà phố gần Quận 7", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn xây nhà phố gần Quận 7"],
-    excerpt: "Xây nhà phố gần Quận 7 tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Xây nhà phố gần Quận 7 tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Xây nhà phố gần Quận 7 là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về xây nhà phố gần Quận 7 — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành. Khu vực TP.HCM có đặc thù hẻm sâu, nhà liền kề và nền đất đa dạng — cần khảo sát thực địa trước khi chốt phương án.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về xây nhà phố gần Quận 7 trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2262,7 +2262,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, xây nhà phố gần Quận 7 hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn xây nhà phố gần Quận 7 sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn xây nhà phố gần Quận 7 sát thực tế.",
     ],
     gallery: [
       { src: m("upload/quan-7/q7-01-thumbnail.png"), alt: "xây nhà phố gần Quận 7 — ảnh 1" },
@@ -2277,7 +2277,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Khảo sát hiện trạng nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["khảo sát hiện trạng nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn khảo sát hiện trạng nhà phố"],
-    excerpt: "Khảo sát hiện trạng nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Khảo sát hiện trạng nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Khảo sát hiện trạng nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về khảo sát hiện trạng nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về khảo sát hiện trạng nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2298,7 +2298,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, khảo sát hiện trạng nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn khảo sát hiện trạng nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn khảo sát hiện trạng nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/phan-tho/pt-01-thumbnail.png"), alt: "khảo sát hiện trạng nhà phố — ảnh 1" },
@@ -2313,7 +2313,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Đơn vị xây nhà phố có bảo hành — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["đơn vị xây nhà phố có bảo hành", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn đơn vị xây nhà phố có bảo hành"],
-    excerpt: "Đơn vị xây nhà phố có bảo hành tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Đơn vị xây nhà phố có bảo hành tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Đơn vị xây nhà phố có bảo hành là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về đơn vị xây nhà phố có bảo hành — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về đơn vị xây nhà phố có bảo hành trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2334,7 +2334,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, đơn vị xây nhà phố có bảo hành hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn đơn vị xây nhà phố có bảo hành sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn đơn vị xây nhà phố có bảo hành sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-01-thumbnail.png"), alt: "đơn vị xây nhà phố có bảo hành — ảnh 1" },
@@ -2349,7 +2349,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thi công nhà phố không phát sinh — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thi công nhà phố không phát sinh", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thi công nhà phố không phát sinh"],
-    excerpt: "Thi công nhà phố không phát sinh tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thi công nhà phố không phát sinh tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thi công nhà phố không phát sinh là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thi công nhà phố không phát sinh — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thi công nhà phố không phát sinh trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2370,7 +2370,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thi công nhà phố không phát sinh hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thi công nhà phố không phát sinh sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thi công nhà phố không phát sinh sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-02-thi-cong.png"), alt: "thi công nhà phố không phát sinh — ảnh 1" },
@@ -2385,7 +2385,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế nhà phố thực tế — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế nhà phố thực tế", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế nhà phố thực tế"],
-    excerpt: "Thiết kế nhà phố thực tế tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế nhà phố thực tế tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế nhà phố thực tế là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế nhà phố thực tế — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế nhà phố thực tế trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2406,7 +2406,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế nhà phố thực tế hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế nhà phố thực tế sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế nhà phố thực tế sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "thiết kế nhà phố thực tế — ảnh 1" },
@@ -2421,7 +2421,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Công ty thiết kế nhà phố TP.HCM — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["công ty thiết kế nhà phố TP.HCM", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn công ty thiết kế nhà phố TP.HCM"],
-    excerpt: "Công ty thiết kế nhà phố TP.HCM tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Công ty thiết kế nhà phố TP.HCM tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Công ty thiết kế nhà phố TP.HCM là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về công ty thiết kế nhà phố TP.HCM — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về công ty thiết kế nhà phố TP.HCM trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2442,7 +2442,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, công ty thiết kế nhà phố TP.HCM hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn công ty thiết kế nhà phố TP.HCM sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn công ty thiết kế nhà phố TP.HCM sát thực tế.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "công ty thiết kế nhà phố TP.HCM — ảnh 1" },
@@ -2457,7 +2457,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Xây nhà phố trọn gói uy tín — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["xây nhà phố trọn gói uy tín", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn xây nhà phố trọn gói uy tín"],
-    excerpt: "Xây nhà phố trọn gói uy tín tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Xây nhà phố trọn gói uy tín tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Xây nhà phố trọn gói uy tín là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về xây nhà phố trọn gói uy tín — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về xây nhà phố trọn gói uy tín trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2478,7 +2478,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, xây nhà phố trọn gói uy tín hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn xây nhà phố trọn gói uy tín sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn xây nhà phố trọn gói uy tín sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tron-goi/tg-02-thi-cong.png"), alt: "xây nhà phố trọn gói uy tín — ảnh 1" },
@@ -2493,7 +2493,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thi công nội thất nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thi công nội thất nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thi công nội thất nhà phố"],
-    excerpt: "Thi công nội thất nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thi công nội thất nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thi công nội thất nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thi công nội thất nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thi công nội thất nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2514,7 +2514,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thi công nội thất nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thi công nội thất nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thi công nội thất nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/hoan-thien-tho/ht-01-thumbnail.png"), alt: "thi công nội thất nhà phố — ảnh 1" },
@@ -2529,7 +2529,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế phòng khách nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế phòng khách nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế phòng khách nhà phố"],
-    excerpt: "Thiết kế phòng khách nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế phòng khách nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế phòng khách nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế phòng khách nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế phòng khách nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2550,7 +2550,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế phòng khách nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế phòng khách nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế phòng khách nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "thiết kế phòng khách nhà phố — ảnh 1" },
@@ -2565,7 +2565,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế bếp nhà phố nhỏ — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế bếp nhà phố nhỏ", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế bếp nhà phố nhỏ"],
-    excerpt: "Thiết kế bếp nhà phố nhỏ tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế bếp nhà phố nhỏ tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế bếp nhà phố nhỏ là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế bếp nhà phố nhỏ — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế bếp nhà phố nhỏ trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2586,7 +2586,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế bếp nhà phố nhỏ hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế bếp nhà phố nhỏ sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế bếp nhà phố nhỏ sát thực tế.",
     ],
     gallery: [
       { src: m("upload/nha-pho/fanpage/fp-nha-sang-01-mat-tien.png"), alt: "thiết kế bếp nhà phố nhỏ — ảnh 1" },
@@ -2601,7 +2601,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế sân thượng nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế sân thượng nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế sân thượng nhà phố"],
-    excerpt: "Thiết kế sân thượng nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế sân thượng nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế sân thượng nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế sân thượng nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế sân thượng nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2622,7 +2622,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế sân thượng nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế sân thượng nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế sân thượng nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/1t2l/1t2l-01-thumbnail.png"), alt: "thiết kế sân thượng nhà phố — ảnh 1" },
@@ -2637,7 +2637,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Nhà phố hiện đại tối giản — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["nhà phố hiện đại tối giản", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn nhà phố hiện đại tối giản"],
-    excerpt: "Nhà phố hiện đại tối giản tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Nhà phố hiện đại tối giản tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Nhà phố hiện đại tối giản là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về nhà phố hiện đại tối giản — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về nhà phố hiện đại tối giản trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2658,7 +2658,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, nhà phố hiện đại tối giản hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn nhà phố hiện đại tối giản sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn nhà phố hiện đại tối giản sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "nhà phố hiện đại tối giản — ảnh 1" },
@@ -2673,7 +2673,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Nhà phố màu trắng hiện đại — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["nhà phố màu trắng hiện đại", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn nhà phố màu trắng hiện đại"],
-    excerpt: "Nhà phố màu trắng hiện đại tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Nhà phố màu trắng hiện đại tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Nhà phố màu trắng hiện đại là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về nhà phố màu trắng hiện đại — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về nhà phố màu trắng hiện đại trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2694,7 +2694,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, nhà phố màu trắng hiện đại hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn nhà phố màu trắng hiện đại sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn nhà phố màu trắng hiện đại sát thực tế.",
     ],
     gallery: [
       { src: m("upload/mat-tien-5m/mt5m-01-thumbnail-mat-tien.png"), alt: "nhà phố màu trắng hiện đại — ảnh 1" },
@@ -2709,7 +2709,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Checklist xây nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["checklist xây nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn checklist xây nhà phố"],
-    excerpt: "Checklist xây nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Checklist xây nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Checklist xây nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về checklist xây nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về checklist xây nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2730,7 +2730,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, checklist xây nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn checklist xây nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn checklist xây nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/kinh-nghiem/kn-01-thumbnail.png"), alt: "checklist xây nhà phố — ảnh 1" },
@@ -2745,7 +2745,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Chọn vật liệu xây nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["chọn vật liệu xây nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn chọn vật liệu xây nhà phố"],
-    excerpt: "Chọn vật liệu xây nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Chọn vật liệu xây nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Chọn vật liệu xây nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về chọn vật liệu xây nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về chọn vật liệu xây nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2766,7 +2766,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, chọn vật liệu xây nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn chọn vật liệu xây nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn chọn vật liệu xây nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/xu-huong-nha-pho/xhnp-01-thumbnail.png"), alt: "chọn vật liệu xây nhà phố — ảnh 1" },
@@ -2781,7 +2781,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Thiết kế nhà phố 2 thế hệ — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["thiết kế nhà phố 2 thế hệ", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn thiết kế nhà phố 2 thế hệ"],
-    excerpt: "Thiết kế nhà phố 2 thế hệ tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Thiết kế nhà phố 2 thế hệ tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Thiết kế nhà phố 2 thế hệ là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về thiết kế nhà phố 2 thế hệ — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về thiết kế nhà phố 2 thế hệ trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2802,7 +2802,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, thiết kế nhà phố 2 thế hệ hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn thiết kế nhà phố 2 thế hệ sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn thiết kế nhà phố 2 thế hệ sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tan-co-dien/tncd-01-thumbnail.png"), alt: "thiết kế nhà phố 2 thế hệ — ảnh 1" },
@@ -2817,7 +2817,7 @@ export const seoArticlesGenerated = [
     imageAlt: "Liên hệ thiết kế thi công nhà phố — Minh Phú Building TP.HCM",
     date: "01/09/2026",
     keywords: ["liên hệ thiết kế thi công nhà phố", "nhà phố TP.HCM", "Minh Phú Building", "thiết kế thi công nhà phố", "tư vấn liên hệ thiết kế thi công nhà phố"],
-    excerpt: "Liên hệ thiết kế thi công nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.",
+    excerpt: "Liên hệ thiết kế thi công nhà phố tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.",
     body: [
       "Liên hệ thiết kế thi công nhà phố là nhu cầu phổ biến của gia chủ tại TP.HCM khi muốn xây mới, cải tạo hoặc tối ưu không gian sống. Bài viết này của Minh Phú Building tổng hợp thông tin thực tế về liên hệ thiết kế thi công nhà phố — giúp bạn hình dung phạm vi công việc, chi phí và cách chọn đơn vị đồng hành.",
       "Thay vì tìm kiếm thông tin rời rạc trên mạng, gia chủ nên nắm khung cơ bản về liên hệ thiết kế thi công nhà phố trước khi nhận báo giá. Một dự toán minh bạch phải tách hạng mục, ghi rõ vật tư tham chiếu và điều kiện nghiệm thu — đặc biệt với nhà phố diện tích hẹp, thi công trong hẻm hoặc nhà cũ cần đánh giá kết cấu.",
@@ -2838,7 +2838,7 @@ export const seoArticlesGenerated = [
       "Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.",
       { type: "h2", text: "Kết luận — liên hệ tư vấn" },
       "Tóm lại, liên hệ thiết kế thi công nhà phố hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.",
-      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn liên hệ thiết kế thi công nhà phố sát thực tế.",
+      "Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn liên hệ thiết kế thi công nhà phố sát thực tế.",
     ],
     gallery: [
       { src: m("upload/tu-van/tv-01-thumbnail.png"), alt: "liên hệ thiết kế thi công nhà phố — ảnh 1" },

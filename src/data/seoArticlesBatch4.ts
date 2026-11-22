@@ -17,7 +17,7 @@ export const seoArticlesBatch4 = [
       "thi công nhà hẻm trung tâm",
     ],
     excerpt:
-      "Thi công nhà phố Quận 1: lưu ý hẻm hẹp trung tâm, nhà cũ liền kề, tiếp cận vật tư và quy hoạch chặt. Tư vấn khảo sát — hotline 0912 166 079.",
+      "Thi công nhà phố Quận 1: lưu ý hẻm hẹp trung tâm, nhà cũ liền kề, tiếp cận vật tư và quy hoạch chặt. Tư vấn khảo sát — hotline 0938 671 154.",
     body: [
       "Quận 1 là trung tâm hành chính – thương mại của TP.HCM, nơi quỹ đất nhà phố khan hiếm và giá trị bất động sản cao. Thi công nhà phố Quận 1 không chỉ là xây dựng kết cấu mà còn phải xử lý hẻm hẹp trung tâm, nhà cũ liền kề, tiếp cận vật tư khó và quy hoạch chặt. Bài viết này của Minh Phú Building tổng hợp kinh nghiệm thực tế khi triển khai thi công nhà phố Quận 1 — giúp gia chủ chuẩn bị hồ sơ, ngân sách và kỳ vọng tiến độ đúng điều kiện địa bàn.",
       "Khác với các quận ven đô thị, thi công nhà phố Quận 1 thường gặp lô đất nhỏ, chiều sâu hạn chế và mật độ xây dựng cao. Nhiều căn nằm trong hẻm cũ vài mét, xe tải không vào được, bê tông phải bơm hoặc đổ từng đợt. Gia chủ cần hiểu rõ các yếu tố này trước khi so sánh báo giá — đơn giá m² trung bình toàn thành phố không phản ánh đúng chi phí thi công nhà phố Quận 1.",
@@ -63,7 +63,7 @@ export const seoArticlesBatch4 = [
         text: "Kết luận — nhận báo giá thi công Quận 1",
       },
       "Thi công nhà phố Quận 1 thành công khi chọn nhà thầu am hiểu hẻm trung tâm, nhà cũ liền kề, tiếp cận vật tư khó và quy hoạch chặt. Khảo sát kỹ, dự toán minh bạch và quy trình nghiệm thu rõ là yếu tố then chốt.",
-      "Nếu bạn có lô đất tại Quận 1, hãy gửi vị trí hẻm, kích thước và số tầng mong muốn. Minh Phú Building tư vấn thi công nhà phố Quận 1 và báo giá sát hiện trường. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0912 166 079.",
+      "Nếu bạn có lô đất tại Quận 1, hãy gửi vị trí hẻm, kích thước và số tầng mong muốn. Minh Phú Building tư vấn thi công nhà phố Quận 1 và báo giá sát hiện trường. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0938 671 154.",
     ],
     gallery: [
       {
@@ -96,7 +96,7 @@ export const seoArticlesBatch4 = [
       "thi công nhà khu đô thị mới",
     ],
     excerpt:
-      "Thi công nhà phố Thủ Đức: khu dân cư mới, đường rộng hơn, mix hẻm và dự án, nền đất đa dạng. Tư vấn khảo sát — hotline 0912 166 079.",
+      "Thi công nhà phố Thủ Đức: khu dân cư mới, đường rộng hơn, mix hẻm và dự án, nền đất đa dạng. Tư vấn khảo sát — hotline 0938 671 154.",
     body: [
       "Thành phố Thủ Đức — sau sáp nhập — là khu vực phát triển mạnh với mix khu dân cư mới, dự án quy hoạch và hẻm dân cư lâu năm. Thi công nhà phố Thủ Đức đòi hỏi nhà thầu nắm đặc thù từng vùng: khu đô thị mới có đường rộng, lô tiêu chuẩn; hẻm cũ vẫn hẹp và sâu; nền đất đa dạng từ san lấp đến đất tự nhiên. Bài viết này của Minh Phú Building tổng hợp kinh nghiệm thi công nhà phố Thủ Đức — giúp gia chủ chọn phương án và báo giá phù hợp.",
       "Khác với trung tâm Quận 1 — hẻm cực hẹp, quy hoạch siết chặt — thi công nhà phố Thủ Đức có nhiều lô đất tiêu chuẩn 4–5m ngang, đường vào rộng hơn, xe tải tiếp cận dễ hơn. Tuy nhiên không phải mọi khu đều giống nhau: khu dân cư mới Hiệp Phú, Long Phước khác hẻm sâu Linh Trung hay Bình Chiểu. Khảo sát hiện trường trước báo giá thi công nhà phố Thủ Đức là bắt buộc.",
@@ -144,7 +144,7 @@ export const seoArticlesBatch4 = [
         text: "Kết luận — nhận báo giá thi công Thủ Đức",
       },
       "Thi công nhà phố Thủ Đức thành công khi nắm đặc thù từng khu: lô tiêu chuẩn, hẻm sâu hay dự án mới. Khảo sát nền đất, dự toán minh bạch và quy trình nghiệm thu rõ là nền tảng.",
-      "Nếu bạn có lô đất tại Thủ Đức, hãy gửi vị trí, kích thước và số tầng mong muốn. Minh Phú Building tư vấn thi công nhà phố Thủ Đức và báo giá sát hiện trường. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0912 166 079.",
+      "Nếu bạn có lô đất tại Thủ Đức, hãy gửi vị trí, kích thước và số tầng mong muốn. Minh Phú Building tư vấn thi công nhà phố Thủ Đức và báo giá sát hiện trường. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0938 671 154.",
     ],
     gallery: [
       {
@@ -177,7 +177,7 @@ export const seoArticlesBatch4 = [
       "thi công nhà hẻm Gò Vấp",
     ],
     excerpt:
-      "Thi công nhà phố Gò Vấp: khu dân cư đông, hẻm sâu, nhà 1 trệt 2–3 lầu phổ biến. Tư vấn khảo sát — hotline 0912 166 079.",
+      "Thi công nhà phố Gò Vấp: khu dân cư đông, hẻm sâu, nhà 1 trệt 2–3 lầu phổ biến. Tư vấn khảo sát — hotline 0938 671 154.",
     body: [
       "Gò Vấp là một trong những quận đông dân cư nhất TP.HCM, mật độ nhà phố cao và mạng lưới hẻm sâu dày đặc. Thi công nhà phố Gò Vấp đòi hỏi kinh nghiệm xử lý khu dân cư đông, hẻm sâu, nhà liền kề và mô hình 1 trệt 2–3 lầu phổ biến. Bài viết này của Minh Phú Building tổng hợp lưu ý thực tế khi triển khai thi công nhà phố Gò Vấp — từ khảo sát nền đến báo giá minh bạch.",
       "Dọc các trục Quang Trung, Phạm Văn Chiêu, Lê Văn Thọ và mạng lưới hẻm nhánh, thi công nhà phố Gò Vấp thường gặp lô 4–5m ngang, chiều sâu 12–18m, xây 1 trệt 2 lầu hoặc 1 trệt 3 lầu. Hẻm sâu 50–100m, rộng 2,5–4m là điển hình — xe tải không vào tận nơi, cần phương án vận chuyển và bơm bê tông phù hợp.",
@@ -227,7 +227,7 @@ export const seoArticlesBatch4 = [
         text: "Kết luận — nhận báo giá thi công Gò Vấp",
       },
       "Thi công nhà phố Gò Vấp thành công khi khảo sát nền kỹ, xử lý hẻm sâu và nhà liền kề đúng quy trình. Chọn nhà thầu am hiểu khu dân cư đông và mô hình 1 trệt 2–3 lầu phổ biến.",
-      "Nếu bạn có lô đất tại Gò Vấp, hãy gửi vị trí hẻm, kích thước và số tầng mong muốn. Minh Phú Building tư vấn thi công nhà phố Gò Vấp và báo giá sát hiện trường. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0912 166 079.",
+      "Nếu bạn có lô đất tại Gò Vấp, hãy gửi vị trí hẻm, kích thước và số tầng mong muốn. Minh Phú Building tư vấn thi công nhà phố Gò Vấp và báo giá sát hiện trường. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0938 671 154.",
     ],
     gallery: [
       {
@@ -260,7 +260,7 @@ export const seoArticlesBatch4 = [
       "đơn giá trọn gói nhà phố",
     ],
     excerpt:
-      "Đơn giá xây nhà phố m² 2026: phần thô, hoàn thiện và trọn gói — cách đọc dự toán minh bạch. Tư vấn dự toán — hotline 0912 166 079.",
+      "Đơn giá xây nhà phố m² 2026: phần thô, hoàn thiện và trọn gói — cách đọc dự toán minh bạch. Tư vấn dự toán — hotline 0938 671 154.",
     body: [
       "Khi lên kế hoạch xây nhà phố, gia chủ thường tìm đơn giá xây nhà phố m2 để ước lượng ngân sách. Tuy nhiên con số m² trên mạng rất đa dạng — từ vài triệu đến hơn chục triệu — vì phạm vi hạng mục, cấp vật tư và điều kiện công trình khác nhau. Bài viết này của Minh Phú Building giải thích đơn giá xây nhà phố m2 theo ba gói: phần thô, hoàn thiện và trọn gói — giúp bạn đọc dự toán đúng và tránh báo giá “rẻ đầu – phát sinh cuối”.",
       "Đơn giá xây nhà phố m2 không phải con số cố định. Nó phụ thuộc diện tích sàn, số tầng, nền đất, điều kiện hẻm, cấp vật tư hoàn thiện và phạm vi hợp đồng. Hiểu cách tính giúp bạn so sánh báo giá công bằng giữa các nhà thầu thay vì chỉ nhìn đơn giá thấp nhất.",
@@ -311,7 +311,7 @@ export const seoArticlesBatch4 = [
         text: "Kết luận — nhận dự toán đơn giá m²",
       },
       "Đơn giá xây nhà phố m2 là công cụ ước lượng — không thay dự toán chi tiết theo hiện trường. Hiểu phần thô, hoàn thiện và trọn gói giúp bạn so sánh báo giá công bằng và kiểm soát ngân sách.",
-      "Gửi diện tích sàn, số tầng và bản vẽ (nếu có). Minh Phú Building lập dự toán đơn giá xây nhà phố m2 minh bạch. Liên hệ hotline 0912 166 079 hoặc xem [báo giá xây nhà phố 2026](/tin-tuc/bao-gia-xay-nha-pho-2026).",
+      "Gửi diện tích sàn, số tầng và bản vẽ (nếu có). Minh Phú Building lập dự toán đơn giá xây nhà phố m2 minh bạch. Liên hệ hotline 0938 671 154 hoặc xem [báo giá xây nhà phố 2026](/tin-tuc/bao-gia-xay-nha-pho-2026).",
     ],
     gallery: [
       {
@@ -344,7 +344,7 @@ export const seoArticlesBatch4 = [
       "chống thấm tường tiếp giáp",
     ],
     excerpt:
-      "Chống thấm nhà phố: mái, sân thượng, WC và tường tiếp giáp — quy trình và vật liệu. Tư vấn khảo sát — hotline 0912 166 079.",
+      "Chống thấm nhà phố: mái, sân thượng, WC và tường tiếp giáp — quy trình và vật liệu. Tư vấn khảo sát — hotline 0938 671 154.",
     body: [
       "Thấm nước là một trong những hư hỏng phổ biến và tốn kém nhất ở nhà phố TP.HCM — đặc biệt vùng mái, sân thượng, WC và tường tiếp giáp hàng xóm. Chống thấm nhà phố đúng quy trình và vật liệu ngay từ đầu tiết kiệm hơn nhiều so với vá thấm lặp lại hàng năm. Bài viết này của Minh Phú Building tổng hợp giải pháp chống thấm nhà phố cho từng vùng — giúp gia chủ xây mới hoặc cải tạo đầu tư đúng chỗ.",
       "Chống thấm nhà phố hiệu quả khi xử lý đồng bộ: mái và sân thượng (nguồn nước mưa), WC và nhà ướt (ống – sàn – tường), tường tiếp giáp (thấm từ hàng xóm hoặc đất). Bỏ qua một vùng dễ lan thấm sang vùng khác — vá cục bộ không giải quyết gốc.",
@@ -394,7 +394,7 @@ export const seoArticlesBatch4 = [
         text: "Kết luận — tư vấn chống thấm nhà phố",
       },
       "Chống thấm nhà phố thành công khi xử lý đồng bộ mái, sân thượng, WC và tường tiếp giáp — đúng quy trình và vật liệu. Đầu tư đúng giai đoạn thi công giúp tránh chi phí vá lặp lại và bảo vệ kết cấu lâu dài.",
-      "Nếu nhà bạn đang thấm hoặc xây mới cần tư vấn chống thấm nhà phố, hãy gửi ảnh vùng thấm. Minh Phú Building khảo sát và đề xuất phương án phù hợp. Liên hệ [trang liên hệ](/lien-he), xem thêm [hoàn thiện nội ngoại thất nhà phố](/tin-tuc/hoan-thien-noi-ngoai-that-nha-pho) hoặc hotline 0912 166 079.",
+      "Nếu nhà bạn đang thấm hoặc xây mới cần tư vấn chống thấm nhà phố, hãy gửi ảnh vùng thấm. Minh Phú Building khảo sát và đề xuất phương án phù hợp. Liên hệ [trang liên hệ](/lien-he), xem thêm [hoàn thiện nội ngoại thất nhà phố](/tin-tuc/hoan-thien-noi-ngoai-that-nha-pho) hoặc hotline 0938 671 154.",
     ],
     gallery: [
       {

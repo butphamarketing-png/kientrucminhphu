@@ -30,7 +30,7 @@ export const seoArticles = [
       "quy trình thi công nhà phố",
     ],
     excerpt:
-      "Thi công nhà phố trọn gói tại Minh Phú Building: quy trình rõ ràng, tiến độ minh bạch và cam kết bàn giao đúng hạng mục. Nhận tư vấn & dự toán — hotline 0912 166 079.",
+      "Thi công nhà phố trọn gói tại Minh Phú Building: quy trình rõ ràng, tiến độ minh bạch và cam kết bàn giao đúng hạng mục. Nhận tư vấn & dự toán — hotline 0938 671 154.",
     body: [
       "Nhiều gia chủ tại TP.HCM muốn một đầu mối chịu trách nhiệm từ móng đến chìa khóa. Thi công nhà phố trọn gói chính là giải pháp đó: thiết kế (nếu cần), phần thô, hoàn thiện, điều phối vật tư và nghiệm thu theo từng giai đoạn. Bài viết này của Minh Phú Building giải thích quy trình, tiến độ và cam kết bàn giao khi chọn thi công nhà phố trọn gói — giúp bạn tránh rủi ro “đội thầu chồng đội thầu”.",
       "Khác với thuê riêng phần thô rồi tự tìm thợ hoàn thiện, thi công nhà phố trọn gói gắn trách nhiệm chất lượng và lịch trình vào một hợp đồng. Gia chủ theo dõi được mốc đổ bê tông, chống thấm, ốp lát, sơn nước và bàn giao. Khi thông tin minh bạch ngay từ đầu, ngân sách và thời gian sống trong nhà mới dễ kiểm soát hơn.",
@@ -61,7 +61,7 @@ export const seoArticles = [
       },
       "Bàn giao không chỉ là trao chìa khóa. Với gói trọn gói, biên bản bàn giao nên kèm checklist: chống thấm, độ phẳng tường sàn, hoạt động điện nước, cửa khóa, lan can an toàn và vệ sinh công trình. Minh Phú Building bàn giao kèm hướng dẫn bảo trì sơ bộ để gia chủ biết chu kỳ kiểm tra mái, khe co giãn và hệ thống thoát nước.",
       "Bảo hành kết cấu và hoàn thiện được ghi rõ thời hạn trên hợp đồng. Nếu phát sinh lỗi thuộc phạm vi thi công, đội ngũ sẽ xử lý theo cam kết — đây là điểm khác biệt quan trọng so với thuê thợ rời không hồ sơ. Chọn thi công nhà phố trọn gói cũng đồng nghĩa chọn trách nhiệm sau bàn giao, không chỉ giá nhân công lúc khởi công.",
-      "Bạn có thể tìm hiểu thêm dịch vụ [thi công xây dựng](/dich-vu/thi-cong-xay-dung) để xem phạm vi hỗ trợ từ khảo sát đến hoàn thiện. Khi đã sẵn sàng gửi hồ sơ hoặc ảnh hiện trạng, hãy dùng trang [liên hệ](/lien-he) hoặc gọi hotline 0912 166 079.",
+      "Bạn có thể tìm hiểu thêm dịch vụ [thi công xây dựng](/dich-vu/thi-cong-xay-dung) để xem phạm vi hỗ trợ từ khảo sát đến hoàn thiện. Khi đã sẵn sàng gửi hồ sơ hoặc ảnh hiện trạng, hãy dùng trang [liên hệ](/lien-he) hoặc gọi hotline 0938 671 154.",
       {
         type: "h2",
         text: "Chi phí và cách đọc dự toán trọn gói",
@@ -84,7 +84,7 @@ export const seoArticles = [
         text: "Kết luận — nhận dự toán thi công nhà phố trọn gói",
       },
       "Thi công nhà phố trọn gói phù hợp khi bạn muốn một đầu mối chịu trách nhiệm tiến độ, chất lượng và bàn giao. Hãy chọn đơn vị có quy trình nghiệm thu rõ, dự toán tách hạng mục và cam kết bảo hành bằng văn bản — không chỉ lời hứa trên mạng.",
-      "Nếu bạn đang lên kế hoạch xây nhà phố tại TP.HCM, hãy gửi kích thước đất, số tầng và ngân sách mong muốn. Minh Phú Building sẽ tư vấn phương án thi công nhà phố trọn gói phù hợp và gửi dự toán minh bạch. Liên hệ qua [trang liên hệ](/lien-he) hoặc hotline 0912 166 079 để được hỗ trợ sớm.",
+      "Nếu bạn đang lên kế hoạch xây nhà phố tại TP.HCM, hãy gửi kích thước đất, số tầng và ngân sách mong muốn. Minh Phú Building sẽ tư vấn phương án thi công nhà phố trọn gói phù hợp và gửi dự toán minh bạch. Liên hệ qua [trang liên hệ](/lien-he) hoặc hotline 0938 671 154 để được hỗ trợ sớm.",
     ],
     gallery: [
       {
@@ -129,7 +129,7 @@ export const seoArticles = [
       "sửa chữa trọn gói nhà phố",
     ],
     excerpt:
-      "Cải tạo nhà phố cũ 2026: nâng tầng, sửa chữa kết cấu và tối ưu công năng mà không nhất thiết phá dựng lại. Tư vấn khảo sát miễn phí — hotline 0912 166 079.",
+      "Cải tạo nhà phố cũ 2026: nâng tầng, sửa chữa kết cấu và tối ưu công năng mà không nhất thiết phá dựng lại. Tư vấn khảo sát miễn phí — hotline 0938 671 154.",
     body: [
       "Sau 15–20 năm sử dụng, nhiều căn nhà phố tại TP.HCM xuống cấp về chống thấm, điện nước và bố trí phòng không còn khớp nhu cầu. Cải tạo nhà phố cũ giúp kéo dài tuổi thọ công trình, tăng diện tích sử dụng và làm mới mặt tiền với chi phí thường thấp hơn xây mới hoàn toàn. Bài viết dưới đây của Minh Phú Building hướng dẫn khi nào nên nâng tầng, khi nào chỉ sửa chữa và cách tối ưu công năng năm 2026.",
       "Cải tạo nhà phố cũ không phải “sơn lại cho đẹp”. Cần đánh giá kết cấu hiện hữu, tường chung liền kề, hệ thống thoát nước và khả năng chịu tải nếu muốn thêm tầng. Chỉ khi khảo sát đủ dữ liệu, phương án cải tạo nhà phố cũ mới an toàn và đúng ngân sách.",
@@ -177,7 +177,7 @@ export const seoArticles = [
         text: "Kết luận — khảo sát trước khi cải tạo nhà phố cũ",
       },
       "Cải tạo nhà phố cũ thành công khi bắt đầu từ khảo sát, ưu tiên an toàn kết cấu rồi mới đến thẩm mỹ. Nâng tầng, sửa chữa và tối ưu công năng chỉ phát huy khi đi đúng thứ tự và có dự toán tách hạng mục.",
-      "Nếu căn nhà phố của bạn cần cải tạo nhà phố cũ năm 2026, hãy gửi ảnh hiện trạng và mô tả nhu cầu (thêm phòng, chống thấm, nâng tầng…). Minh Phú Building tư vấn phương án phù hợp ngân sách. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0912 166 079.",
+      "Nếu căn nhà phố của bạn cần cải tạo nhà phố cũ năm 2026, hãy gửi ảnh hiện trạng và mô tả nhu cầu (thêm phòng, chống thấm, nâng tầng…). Minh Phú Building tư vấn phương án phù hợp ngân sách. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0938 671 154.",
     ],
     gallery: [
       {
@@ -222,7 +222,7 @@ export const seoArticles = [
       "chi phí phần thô TP.HCM",
     ],
     excerpt:
-      "Báo giá nhà phố phần thô 2026: khung đơn giá m² và checklist hạng mục cần có để tránh phát sinh. Nhận dự toán theo hiện trạng — hotline 0912 166 079.",
+      "Báo giá nhà phố phần thô 2026: khung đơn giá m² và checklist hạng mục cần có để tránh phát sinh. Nhận dự toán theo hiện trạng — hotline 0938 671 154.",
     body: [
       "Phần thô quyết định “xương sống” của ngôi nhà. Báo giá nhà phố phần thô giúp gia chủ kiểm soát chi phí móng, khung, sàn, tường và mái trước khi chọn cấp hoàn thiện. Năm 2026, biến động giá thép – xi măng và điều kiện nền đất tại TP.HCM khiến việc đọc đúng một bản báo giá nhà phố phần thô trở nên quan trọng hơn bao giờ hết.",
       "Bài viết của Minh Phú Building tổng hợp đơn giá tham khảo, hạng mục bắt buộc và cách soi dự toán để báo giá nhà phố phần thô không bị “rẻ đầu – phát sinh cuối”. Bạn cũng có thể đối chiếu với bài [báo giá xây nhà phố 2026](/tin-tuc/bao-gia-xay-nha-pho-2026) để thấy vị trí của phần thô trong tổng ngân sách.",
@@ -270,7 +270,7 @@ export const seoArticles = [
         text: "Kết luận — nhận báo giá nhà phố phần thô minh bạch",
       },
       "Báo giá nhà phố phần thô chỉ hữu ích khi tách hạng mục, ghi rõ vật tư và gắn với hiện trạng lô đất. Đừng quyết định chỉ vì một con số m² thấp nhất trên mạng.",
-      "Gửi diện tích, số tầng và bản vẽ (nếu có) để Minh Phú Building lập báo giá nhà phố phần thô 2026 sát thực tế. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0912 166 079 — hoặc đối chiếu thêm tổng quan tại bài [báo giá xây nhà phố 2026](/tin-tuc/bao-gia-xay-nha-pho-2026).",
+      "Gửi diện tích, số tầng và bản vẽ (nếu có) để Minh Phú Building lập báo giá nhà phố phần thô 2026 sát thực tế. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0938 671 154 — hoặc đối chiếu thêm tổng quan tại bài [báo giá xây nhà phố 2026](/tin-tuc/bao-gia-xay-nha-pho-2026).",
     ],
     gallery: [
       {
@@ -315,7 +315,7 @@ export const seoArticles = [
       "thiết kế nhà phố TP.HCM",
     ],
     excerpt:
-      "Thiết kế nhà phố 1 trệt 2 lầu: gợi ý mặt bằng mẫu, bố trí công năng và giải pháp ánh sáng cho lô phổ biến tại TP.HCM. Tư vấn concept — 0912 166 079.",
+      "Thiết kế nhà phố 1 trệt 2 lầu: gợi ý mặt bằng mẫu, bố trí công năng và giải pháp ánh sáng cho lô phổ biến tại TP.HCM. Tư vấn concept — 0938 671 154.",
     body: [
       "Phương án thiết kế nhà phố 1 trệt 2 lầu đang là lựa chọn phổ biến với gia đình 4–6 người tại TP.HCM: đủ phòng ngủ, có chỗ thờ hoặc làm việc, vẫn kiểm soát được chi phí xây dựng. Bài viết này của Minh Phú Building gợi ý mặt bằng mẫu, cách đặt cầu thang – thông tầng và tối ưu ánh sáng khi thiết kế nhà phố 1 trệt 2 lầu trên các mặt tiền từ 4–6m.",
       "Thiết kế nhà phố 1 trệt 2 lầu thành công không nằm ở việc “nhồi” thật nhiều phòng, mà ở luồng đi hợp lý, ánh sáng xuyên tầng và không gian sinh hoạt chung đủ rộng. Khi concept đúng từ đầu, dự toán thi công sau này cũng ít phát sinh vì ít phải đục phá chỉnh sửa.",
@@ -365,7 +365,7 @@ export const seoArticles = [
         text: "Kết luận — nhận concept nhà 1 trệt 2 lầu",
       },
       "Thiết kế nhà phố 1 trệt 2 lầu tối ưu khi mặt bằng rõ việc, ánh sáng xuyên tầng và cầu thang không “nuốt” diện tích giữa nhà. Hãy chốt nhu cầu thật trước khi chạy theo chi tiết trang trí.",
-      "Gửi kích thước đất và số thành viên để Minh Phú Building đề xuất thiết kế nhà phố 1 trệt 2 lầu phù hợp. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0912 166 079.",
+      "Gửi kích thước đất và số thành viên để Minh Phú Building đề xuất thiết kế nhà phố 1 trệt 2 lầu phù hợp. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0938 671 154.",
     ],
     gallery: [
       {
@@ -410,7 +410,7 @@ export const seoArticles = [
       "hoàn thiện nhà phố TP.HCM",
     ],
     excerpt:
-      "Hoàn thiện nhà đã xây thô: checklist hạng mục, gợi ý vật tư và báo giá tham khảo để bàn giao ở được. Tư vấn khảo sát hiện trạng — 0912 166 079.",
+      "Hoàn thiện nhà đã xây thô: checklist hạng mục, gợi ý vật tư và báo giá tham khảo để bàn giao ở được. Tư vấn khảo sát hiện trạng — 0938 671 154.",
     body: [
       "Nhiều gia chủ dừng ở phần thô để tích lũy vốn hoặc tự chọn vật liệu. Giai đoạn hoàn thiện nhà đã xây thô quyết định thẩm mỹ, độ bền bề mặt và trải nghiệm ở hàng ngày. Bài viết của Minh Phú Building liệt kê hạng mục cần có, cách chọn vật tư và khung báo giá tham khảo khi hoàn thiện nhà đã xây thô tại TP.HCM năm 2026.",
       "Hoàn thiện nhà đã xây thô không chỉ là “ốp gạch – sơn nước”. Cần kiểm tra chống thấm, độ phẳng tường sàn, hệ thống điện nước chờ và khả năng thi công trong điều kiện nhà đã dựng khung. Thiếu bước khảo sát, dự toán dễ lệch và tiến độ dễ vỡ.",
@@ -461,7 +461,7 @@ export const seoArticles = [
         text: "Kết luận — khảo sát nhà thô trước khi chốt gói",
       },
       "Hoàn thiện nhà đã xây thô đẹp và bền khi bắt đầu từ hiện trạng thật, chọn vật tư đúng cấp ngân sách và nghiệm thu theo checklist. Đừng vội ốp lát khi chống thấm chưa xong.",
-      "Gửi ảnh nhà thô và nhu cầu cấp hoàn thiện để Minh Phú Building lập dự toán hoàn thiện nhà đã xây thô. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0912 166 079.",
+      "Gửi ảnh nhà thô và nhu cầu cấp hoàn thiện để Minh Phú Building lập dự toán hoàn thiện nhà đã xây thô. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0938 671 154.",
     ],
     gallery: [
       {
@@ -506,7 +506,7 @@ export const seoArticles = [
       "thi công nhà phố TP.HCM",
     ],
     excerpt:
-      "Thi công nhà phố Quận 7 tại Minh Phú Building: khảo sát hiện trạng thực tế, báo giá minh bạch theo hạng mục. Hotline tư vấn 0912 166 079.",
+      "Thi công nhà phố Quận 7 tại Minh Phú Building: khảo sát hiện trạng thực tế, báo giá minh bạch theo hạng mục. Hotline tư vấn 0938 671 154.",
     body: [
       "Quận 7 là khu vực nhiều khu đô thị mới, hẻm dân cư hiện hữu và nhà phố liền kề với điều kiện thi công khác nhau rõ rệt. Thi công nhà phố Quận 7 vì thế không thể áp một đơn giá m² chung cho mọi tuyến đường. Minh Phú Building ưu tiên khảo sát hiện trạng — nền đất, hẻm xe, tường liền kề — trước khi gửi báo giá, giúp gia chủ tại Quận 7 và TP.HCM kiểm soát ngân sách sát thực tế.",
       "Bài viết này giải thích quy trình thi công nhà phố Quận 7, các yếu tố làm lệch chi phí giữa Phú Mỹ Hưng, khu dân cư hiện hữu và các tuyến hẻm nhỏ, cùng cách đọc dự toán minh bạch trước khi khởi công.",
@@ -549,14 +549,14 @@ export const seoArticles = [
       "Thi công nhà phố Quận 7 có bắt buộc khảo sát không? Có — đặc biệt với hẻm nhỏ và nền đất chưa rõ. Khảo sát giúp báo giá sát hơn.",
       "Thời gian thi công bao lâu? Phụ thuộc số tầng, diện tích và điều kiện tiếp cận. Lịch chi tiết được gắn vào hợp đồng thi công nhà phố Quận 7.",
       "Có nhận thi công cải tạo tại Quận 7 không? Có. Quy trình bổ sung đánh giá kết cấu trước khi báo giá.",
-      "Hotline tư vấn? Gọi 0912 166 079 hoặc để lại thông tin trên [trang liên hệ](/lien-he).",
+      "Hotline tư vấn? Gọi 0938 671 154 hoặc để lại thông tin trên [trang liên hệ](/lien-he).",
       "Tham khảo quy định xây dựng ở đâu? Xem các thông tin kỹ thuật – quản lý xây dựng tại [Bộ Xây dựng](https://moc.gov.vn) và hỏi thêm theo địa chỉ lô đất cụ thể tại Quận 7, TP.HCM.",
       {
         type: "h2",
         text: "Kết luận — khảo sát lô đất Quận 7 hôm nay",
       },
       "Thi công nhà phố Quận 7 hiệu quả khi bắt đầu từ hiện trạng thật và báo giá tách hạng mục. Địa chất, hẻm xe và nhà liền kề là ba biến số không thể bỏ qua tại khu vực này của TP.HCM.",
-      "Gửi địa chỉ lô đất hoặc ảnh hiện trạng để Minh Phú Building tư vấn phương án thi công nhà phố Quận 7 phù hợp ngân sách. Hotline 0912 166 079 — sẵn sàng hỗ trợ khảo sát.",
+      "Gửi địa chỉ lô đất hoặc ảnh hiện trạng để Minh Phú Building tư vấn phương án thi công nhà phố Quận 7 phù hợp ngân sách. Hotline 0938 671 154 — sẵn sàng hỗ trợ khảo sát.",
     ],
     gallery: [
       {
@@ -601,7 +601,7 @@ export const seoArticles = [
       "xây nhà phố TP.HCM",
     ],
     excerpt:
-      "Kinh nghiệm xây nhà phố lần đầu: 10 việc cần làm trước khởi công — từ ngân sách, pháp lý đến chọn nhà thầu. Tư vấn miễn phí: 0912 166 079.",
+      "Kinh nghiệm xây nhà phố lần đầu: 10 việc cần làm trước khởi công — từ ngân sách, pháp lý đến chọn nhà thầu. Tư vấn miễn phí: 0938 671 154.",
     body: [
       "Xây nhà là quyết định lớn về tài chính và thời gian sống. Kinh nghiệm xây nhà phố lần đầu cho thấy hầu hết phát sinh đến từ chuẩn bị thiếu: ngân sách chưa chốt cấp hoàn thiện, hồ sơ pháp lý chậm, hoặc chọn nhà thầu chỉ vì giá thấp. Bài viết của Minh Phú Building tổng hợp 10 việc nên làm trước khi khởi công để kinh nghiệm xây nhà phố lần đầu của bạn suôn sẻ hơn.",
       "Đọc checklist này trước khi đổ móng sẽ giúp bạn đặt đúng câu hỏi với kiến trúc sư và nhà thầu. Kinh nghiệm xây nhà phố lần đầu không phải “biết hết kỹ thuật”, mà là biết kiểm soát thông tin và thứ tự ưu tiên.",
@@ -650,13 +650,13 @@ export const seoArticles = [
       "Cần bao nhiêu tiền dự phòng? Thường 10–15% tổng mức đầu tư tùy độ phức tạp hiện trạng.",
       "Có tự giám sát được không? Được ở mức checklist cơ bản, nhưng hạng mục kết cấu nên nhờ người có chuyên môn. Đó là ranh giới an toàn trong kinh nghiệm xây nhà phố lần đầu.",
       "Khi nào nên gọi Minh Phú Building? Ngay từ lúc có kích thước đất và ngân sách sơ bộ — càng sớm càng giảm vòng chỉnh sửa.",
-      "Liên hệ thế nào? Qua [trang liên hệ](/lien-he) hoặc hotline 0912 166 079.",
+      "Liên hệ thế nào? Qua [trang liên hệ](/lien-he) hoặc hotline 0938 671 154.",
       {
         type: "h2",
         text: "Kết luận — khởi công khi đã đủ 10 việc",
       },
       "Kinh nghiệm xây nhà phố lần đầu rút gọn thành một câu: chuẩn bị kỹ trước khởi công rẻ hơn sửa sai sau đổ bê tông. Hãy hoàn tất ngân sách, pháp lý, thiết kế, dự toán và nhà thầu trước khi động thổ.",
-      "Nếu bạn đang ở bước đầu, Minh Phú Building hỗ trợ tư vấn checklist theo đúng lô đất của bạn. Để lại thông tin trên [trang liên hệ](/lien-he) hoặc gọi 0912 166 079 để bắt đầu với kinh nghiệm xây nhà phố lần đầu được đồng hành đúng việc.",
+      "Nếu bạn đang ở bước đầu, Minh Phú Building hỗ trợ tư vấn checklist theo đúng lô đất của bạn. Để lại thông tin trên [trang liên hệ](/lien-he) hoặc gọi 0938 671 154 để bắt đầu với kinh nghiệm xây nhà phố lần đầu được đồng hành đúng việc.",
     ],
     gallery: [
       {
@@ -703,7 +703,7 @@ export const phongCachSangArticle = {
     "nhà phố tối ưu ánh sáng",
   ],
   excerpt:
-    "Nhà phố phong cách sáng 2026: tường trắng, kính lớn, nội thất tông sáng giúp mặt tiền hẹp vẫn thoáng. Minh Phú Building gợi ý thiết kế & thi công — 0912 166 079.",
+    "Nhà phố phong cách sáng 2026: tường trắng, kính lớn, nội thất tông sáng giúp mặt tiền hẹp vẫn thoáng. Minh Phú Building gợi ý thiết kế & thi công — 0938 671 154.",
   body: [
     "Nhà phố phong cách sáng đang được nhiều gia đình đô thị tại TP.HCM lựa chọn vì tạo cảm giác rộng, sạch và dễ phối nội thất. Tường trắng – xám nhạt, kính lớn, sàn sáng và ít chi tiết rườm rà giúp ánh sáng tự nhiên đi sâu vào nhà — khắc phục nhược điểm mặt tiền hẹp, chiều sâu dài. Bài viết này mở rộng cách hiểu về nhà phố phong cách sáng năm 2026: từ mặt tiền, mặt bằng đến vật liệu và ngân sách.",
     "Khác với phong cách nặng phào chỉ hoặc mặt dựng tối màu, nhà phố phong cách sáng ưu tiên khối hình học rõ, bề mặt phản quang vừa phải và không gian liên thông. Mục tiêu không phải “trắng tinh mọi góc” mà là đủ sáng ban ngày, dễ vệ sinh và dễ sống lâu dài trong khí hậu nóng ẩm.",
@@ -742,7 +742,7 @@ export const phongCachSangArticle = {
       },
       "Khảo sát lô đất → concept mặt tiền & mặt bằng theo hướng sáng thoáng → chỉnh theo số thành viên → hồ sơ kỹ thuật → thi công thô/hoàn thiện hoặc trọn gói → bàn giao. Gia chủ được tư vấn hướng nhà và kích thước cửa sớm để tránh sửa lớn sau này.",
       "Nếu mặt tiền hẹp, kết hợp giải pháp trong bài [thiết kế nhà phố mặt tiền 5m](/tin-tuc/thiet-ke-nha-pho-mat-tien-5m). Nếu muốn một đầu mối xây dựng, xem [thi công nhà phố trọn gói](/tin-tuc/thi-cong-nha-pho-tron-goi) và dịch vụ [thiết kế nhà phố](/dich-vu/thiet-ke-nha-pho).",
-      "Hotline 0912 166 079 hỗ trợ nhận ảnh hiện trạng và tư vấn concept nhà phố phong cách sáng theo ngân sách thực tế.",
+      "Hotline 0938 671 154 hỗ trợ nhận ảnh hiện trạng và tư vấn concept nhà phố phong cách sáng theo ngân sách thực tế.",
       "Khi chọn mẫu cửa và lan can, hãy xem phối cảnh cả ban ngày lẫn ban đêm. Một mặt tiền trắng đẹp lúc nắng có thể bị “phẳng” về đêm nếu thiếu lớp đèn âm hợp lý — điểm hay quên khi làm mặt tiền tông sáng.",
       "Gia chủ có trẻ nhỏ nên ưu tiên góc bo, lan can đặc đủ cao và sàn chống trơn khu ướt. Không gian thông thoáng càng cần chi tiết bảo vệ rõ ràng, dù thẩm mỹ vẫn theo nhà phố phong cách sáng.",
     {
@@ -759,7 +759,7 @@ export const phongCachSangArticle = {
       text: "Kết luận — chọn nhà phố phong cách sáng cho nhu cầu đô thị",
     },
     "Nhà phố phong cách sáng phù hợp gia chủ muốn không gian thoáng, dễ phối đồ và tận dụng ánh sáng tự nhiên trên quỹ đất hẹp. Giữ khối mặt tiền rõ, thông tầng hợp lý và vật liệu chịu khí hậu — đó là công thức bền hơn chạy theo trend màu ngắn hạn.",
-    "Gửi kích thước đất và số thành viên để Minh Phú Building đề xuất concept nhà phố phong cách sáng 2026. Liên hệ [trang liên hệ](/lien-he) hoặc gọi 0912 166 079 để được hỗ trợ.",
+    "Gửi kích thước đất và số thành viên để Minh Phú Building đề xuất concept nhà phố phong cách sáng 2026. Liên hệ [trang liên hệ](/lien-he) hoặc gọi 0938 671 154 để được hỗ trợ.",
   ],
   gallery: [
     {

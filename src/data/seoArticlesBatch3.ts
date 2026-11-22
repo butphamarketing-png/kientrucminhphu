@@ -17,7 +17,7 @@ export const seoArticlesBatch3 = [
       "giải pháp nhiệt nhà phố",
     ],
     excerpt:
-      "Chống nóng nhà phố tại TP.HCM: giải pháp mái che, sân thượng, cách nhiệt mặt dựng và quy trình thi công. Tư vấn khảo sát miễn phí — hotline 0912 166 079.",
+      "Chống nóng nhà phố tại TP.HCM: giải pháp mái che, sân thượng, cách nhiệt mặt dựng và quy trình thi công. Tư vấn khảo sát miễn phí — hotline 0938 671 154.",
     body: [
       "TP.HCM có khí hậu nhiệt đới gió mùa, nắng nóng kéo dài và mưa lớn theo mùa. Nhà phố mặt tiền hẹp, tầng trên tiếp xúc trực tiếp với mái và mặt dựng hướng Tây thường bị nóng bức, tốn điện điều hòa và giảm chất lượng sống. Chống nóng nhà phố không còn là “tùy chọn sang” mà là yêu cầu thiết thực khi xây mới hoặc cải tạo. Bài viết này của Minh Phú Building tổng hợp giải pháp chống nóng nhà phố từ mái, sân thượng đến mặt dựng — giúp gia chủ lên kế hoạch đầu tư đúng chỗ, đúng ngân sách.",
       "Chống nóng nhà phố hiệu quả khi xử lý đồng bộ ba lớp: giảm hấp thụ nhiệt từ mái và mặt dựng, tăng thoát nhiệt tự nhiên, và hạn chế tích nhiệt vào không gian sống. Nhiều căn chỉ trát sơn sáng màu hoặc lắp thêm mái che tạm vẫn nóng vì bỏ qua lớp cách nhiệt hoặc thông gió mái. Hiểu nguyên lý trước khi chọn vật liệu giúp bạn tránh chi phí lặp lại sau vài mùa hè.",
@@ -65,7 +65,7 @@ export const seoArticlesBatch3 = [
         text: "Kết luận — tư vấn chống nóng nhà phố",
       },
       "Chống nóng nhà phố thành công khi xử lý đồng bộ mái, sân thượng và mặt dựng thay vì vá từng chỗ. Đầu tư đúng lớp cách nhiệt và thông gió giúp giảm điện năng, tăng tuổi thọ hoàn thiện và cải thiện chất lượng sống lâu dài.",
-      "Nếu căn nhà của bạn đang nóng bức mùa hè, hãy gửi ảnh mái, sân thượng và hướng nhà. Minh Phú Building tư vấn phương án chống nóng nhà phố phù hợp ngân sách. Liên hệ qua [trang liên hệ](/lien-he) hoặc hotline 0912 166 079.",
+      "Nếu căn nhà của bạn đang nóng bức mùa hè, hãy gửi ảnh mái, sân thượng và hướng nhà. Minh Phú Building tư vấn phương án chống nóng nhà phố phù hợp ngân sách. Liên hệ qua [trang liên hệ](/lien-he) hoặc hotline 0938 671 154.",
     ],
     gallery: [
       {
@@ -98,7 +98,7 @@ export const seoArticlesBatch3 = [
       "quy trình thông gió nhà phố",
     ],
     excerpt:
-      "Thông gió nhà ống hẹp: giải pháp giếng trời, cửa sổ, cầu thang thông tầng và quy trình thiết kế. Tư vấn miễn phí — hotline 0912 166 079.",
+      "Thông gió nhà ống hẹp: giải pháp giếng trời, cửa sổ, cầu thang thông tầng và quy trình thiết kế. Tư vấn miễn phí — hotline 0938 671 154.",
     body: [
       "Nhà ống hẹp — mặt tiền 3–5m, chiều sâu 15–25m — là mô hình phổ biến tại TP.HCM. Không gian giữa nhà thường thiếu ánh sáng và khí lưu thông, dẫn đến ẩm mốc, mùi khó chịu và cảm giác ngột ngạt. Thông gió nhà ống hẹp là yêu cầu cốt lõi trong thiết kế, không thể bù bằng điều hòa hay quạt nếu không có lối thoát khí tự nhiên. Bài viết này của Minh Phú Building trình bày giải pháp thông gió nhà ống hẹp qua giếng trời, cửa sổ và quy trình thiết kế bài bản.",
       "Thông gió nhà ống hẹp dựa trên nguyên lý đối lưu: khí nóng nhẹ bay lên và thoát qua giếng trời hoặc cửa sổ tầng trên; khí mát từ cửa trước, cửa sau hoặc sân nhỏ được hút vào. Thiết kế thiếu “đường thở” — chỉ có cửa một phía hoặc giếng trời quá nhỏ — khiến không khí ứ đọng ở tầng giữa. Hiểu luồng gió giúp bạn đánh giá phương án kiến trúc trước khi ký hợp đồng thi công.",
@@ -145,7 +145,7 @@ export const seoArticlesBatch3 = [
         text: "Kết luận — thiết kế thông gió nhà ống hẹp",
       },
       "Thông gió nhà ống hẹp thành công khi kết hợp giếng trời, cửa sổ hai phía, cầu thang thông tầng và quy trình thiết kế rõ ràng. Đầu tư đúng giai đoạn thiết kế giúp nhà thoáng, ít ẩm mốc và tiết kiệm chi phí vận hành lâu dài.",
-      "Nếu bạn đang lên kế hoạch xây hoặc cải tạo nhà ống hẹp, hãy gửi kích thước đất và sơ đồ hiện trạng. Minh Phú Building tư vấn phương án thông gió nhà ống hẹp phù hợp. Liên hệ qua [thiết kế nhà phố](/dich-vu/thiet-ke-nha-pho) hoặc hotline 0912 166 079.",
+      "Nếu bạn đang lên kế hoạch xây hoặc cải tạo nhà ống hẹp, hãy gửi kích thước đất và sơ đồ hiện trạng. Minh Phú Building tư vấn phương án thông gió nhà ống hẹp phù hợp. Liên hệ qua [thiết kế nhà phố](/dich-vu/thiet-ke-nha-pho) hoặc hotline 0938 671 154.",
     ],
     gallery: [
       {
@@ -178,7 +178,7 @@ export const seoArticlesBatch3 = [
       "thiết kế nhà phố TP.HCM 2026",
     ],
     excerpt:
-      "Xu hướng nhà phố 2026: phong cách kiến trúc, công nghệ smart home và vật liệu bền vững tại TP.HCM. Tư vấn concept — hotline 0912 166 079.",
+      "Xu hướng nhà phố 2026: phong cách kiến trúc, công nghệ smart home và vật liệu bền vững tại TP.HCM. Tư vấn concept — hotline 0938 671 154.",
     body: [
       "Năm 2026, thị trường nhà phố tại TP.HCM chuyển dần từ “xây cho đủ ở” sang “xây cho sống lâu dài, tiết kiệm vận hành và thẩm mỹ đồng bộ”. Xu hướng nhà phố 2026 phản ánh điều đó qua ba trục: phong cách kiến trúc linh hoạt, công nghệ hỗ trợ sinh hoạt, và vật liệu bền vững – dễ bảo trì. Bài viết này của Minh Phú Building tổng hợp xu hướng nhà phố 2026 giúp gia chủ định hướng trước khi thiết kế hoặc cải tạo.",
       "Xu hướng nhà phố 2026 không đồng nghĩa đuổi theo mốt ngắn hạn. Gia chủ ngày càng ưu tiên giải pháp thực tế: chống nóng, thông gió, chống thấm, công năng linh hoạt và chi phí vận hành hợp lý. Nắm xu hướng giúp bạn trao đổi hiệu quả với kiến trúc sư và nhà thầu, tránh đầu tư vào hạng mục lỗi thời hoặc khó bảo trì.",
@@ -230,7 +230,7 @@ export const seoArticlesBatch3 = [
         text: "Kết luận — định hướng xu hướng nhà phố 2026",
       },
       "Xu hướng nhà phố 2026 hướng đến nhà đẹp, bền, tiện vận hành và phù hợp khí hậu TP.HCM. Hãy bắt đầu từ nhu cầu gia đình, chọn phong cách và vật liệu đồng bộ, đồng thời đầu tư đúng các hạng mục kỹ thuật nền.",
-      "Nếu bạn đang lên kế hoạch xây nhà phố năm 2026, hãy gửi kích thước đất và ngân sách mong muốn. Minh Phú Building tư vấn concept theo xu hướng nhà phố 2026 phù hợp thực tế. Liên hệ hotline 0912 166 079 hoặc xem thêm [mẫu nhà phố hiện đại 2026](/tin-tuc/mau-nha-pho-hien-dai-2026).",
+      "Nếu bạn đang lên kế hoạch xây nhà phố năm 2026, hãy gửi kích thước đất và ngân sách mong muốn. Minh Phú Building tư vấn concept theo xu hướng nhà phố 2026 phù hợp thực tế. Liên hệ hotline 0938 671 154 hoặc xem thêm [mẫu nhà phố hiện đại 2026](/tin-tuc/mau-nha-pho-hien-dai-2026).",
     ],
     gallery: [
       {
@@ -263,7 +263,7 @@ export const seoArticlesBatch3 = [
       "dự toán xây nhà phố TP.HCM",
     ],
     excerpt:
-      "Tư vấn xây nhà phố miễn phí tại Minh Phú Building: quy trình, hồ sơ cần chuẩn bị và cách nhận dự toán sơ bộ. Hotline 0912 166 079.",
+      "Tư vấn xây nhà phố miễn phí tại Minh Phú Building: quy trình, hồ sơ cần chuẩn bị và cách nhận dự toán sơ bộ. Hotline 0938 671 154.",
     body: [
       "Bước đầu khi có ý định xây nhà phố thường là tìm hiểu chi phí, phương án thiết kế và quy trình thi công — trong khi thông tin trên mạng rất đa dạng và khó đối chiếu. Tư vấn xây nhà phố miễn phí từ đơn vị thi công uy tín giúp gia chủ có định hướng ban đầu trước khi cam kết ngân sách lớn. Bài viết này của Minh Phú Building giải thích quy trình tư vấn xây nhà phố miễn phí, hồ sơ nên chuẩn bị và những gì bạn có thể nhận được sau buổi trao đổi.",
       "Tư vấn xây nhà phố miễn phí không đồng nghĩa “thiết kế chi tiết không mất phí”. Đó là bước khảo sát nhu cầu, gợi ý phương án sơ bộ, khung chi phí và lộ trình thủ tục — giúp hai bên hiểu nhau trước khi ký hợp đồng thiết kế hoặc thi công. Chuẩn bị hồ sơ đầy đủ giúp buổi tư vấn xây nhà phố miễn phí hiệu quả hơn và tiết kiệm thời gian qua lại.",
@@ -298,7 +298,7 @@ export const seoArticlesBatch3 = [
         type: "h2",
         text: "Cách đặt lịch và liên hệ",
       },
-      "Đặt lịch tư vấn xây nhà phố miễn phí qua hotline 0912 166 079, form [trang liên hệ](/lien-he), hoặc gửi Zalo kèm ảnh lô đất. Nên hẹn trước để đội ngũ chuẩn bị tham chiếu công trình tương tự và khung giá cập nhật.",
+      "Đặt lịch tư vấn xây nhà phố miễn phí qua hotline 0938 671 154, form [trang liên hệ](/lien-he), hoặc gửi Zalo kèm ảnh lô đất. Nên hẹn trước để đội ngũ chuẩn bị tham chiếu công trình tương tự và khung giá cập nhật.",
       "Buổi tư vấn xây nhà phố miễn phí kéo dài khoảng 30–60 phút tùy độ phức tạp. Gia chủ nên mang hoặc gửi trước hồ sơ đã liệt kê để tối đa thời gian trao đổi phương án thay vì chỉ đo đạc cơ bản.",
       {
         type: "h2",
@@ -314,7 +314,7 @@ export const seoArticlesBatch3 = [
         text: "Kết luận — đặt lịch tư vấn xây nhà phố miễn phí",
       },
       "Tư vấn xây nhà phố miễn phí là bước khởi đầu quan trọng giúp gia chủ có định hướng chi phí, phương án và hồ sơ trước khi đầu tư lớn. Chuẩn bị thông tin đầy đủ giúp buổi trao đổi hiệu quả và tiết kiệm thời gian.",
-      "Hãy gửi kích thước lô đất, nhu cầu và ngân sách dự kiến. Minh Phú Building sắp xếp tư vấn xây nhà phố miễn phí và gợi ý bước tiếp theo phù hợp. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0912 166 079.",
+      "Hãy gửi kích thước lô đất, nhu cầu và ngân sách dự kiến. Minh Phú Building sắp xếp tư vấn xây nhà phố miễn phí và gợi ý bước tiếp theo phù hợp. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0938 671 154.",
     ],
     gallery: [
       {
@@ -347,7 +347,7 @@ export const seoArticlesBatch3 = [
       "thi công nhà hẻm Bình Thạnh",
     ],
     excerpt:
-      "Thi công nhà phố Quận Bình Thạnh: lưu ý hẻm sâu, nhà liền kề, nền đất và báo giá tham khảo. Tư vấn khảo sát — hotline 0912 166 079.",
+      "Thi công nhà phố Quận Bình Thạnh: lưu ý hẻm sâu, nhà liền kề, nền đất và báo giá tham khảo. Tư vấn khảo sát — hotline 0938 671 154.",
     body: [
       "Quận Bình Thạnh là một trong những khu vực đông dân cư và nhà phố cũ – mới xen kẽ nhất TP.HCM. Dọc các trục như Xô Viết Nghệ Tĩnh, Phạm Văn Đồng và mạng lưới hẻm nhánh, thi công nhà phố Quận Bình Thạnh đòi hỏi kinh nghiệm xử lý hẻm sâu, nhà liền kề và nền đất khu dân cư lâu năm. Bài viết này của Minh Phú Building tổng hợp lưu ý thực tế khi triển khai thi công nhà phố Quận Bình Thạnh — khác biệt so với các quận mới như Quận 7.",
       "Khu vực gần Xô Viết Nghệ Tĩnh có mật độ xây dựng cao, nhiều căn nhà 3–4 tầng xây dính tường chung hoặc khoảng cách chỉ vài chục centimet. Thi công nhà phố Quận Bình Thạnh phải khảo sát kết cấu lân cận, thỏa thuận giờ làm việc và biện pháp chống rung – nứt trước khi đục móng hoặc ép cọc. Bỏ qua bước này dễ phát sinh tranh chấp và chi phí bồi thường.",
@@ -394,7 +394,7 @@ export const seoArticlesBatch3 = [
         text: "Kết luận — nhận báo giá thi công Bình Thạnh",
       },
       "Thi công nhà phố Quận Bình Thạnh thành công khi chọn nhà thầu am hiểu hẻm sâu, nhà liền kề và nền đất khu cũ. Khảo sát kỹ, dự toán minh bạch và quy trình nghiệm thu rõ là yếu tố then chốt.",
-      "Nếu bạn có lô đất tại Bình Thạnh, hãy gửi vị trí hẻm, kích thước và số tầng mong muốn. Minh Phú Building tư vấn thi công nhà phố Quận Bình Thạnh và báo giá sát hiện trường. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0912 166 079.",
+      "Nếu bạn có lô đất tại Bình Thạnh, hãy gửi vị trí hẻm, kích thước và số tầng mong muốn. Minh Phú Building tư vấn thi công nhà phố Quận Bình Thạnh và báo giá sát hiện trường. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0938 671 154.",
     ],
     gallery: [
       {

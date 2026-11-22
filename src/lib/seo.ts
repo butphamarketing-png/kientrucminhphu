@@ -9,7 +9,7 @@ export const GOOGLE_SITE_VERIFICATION = "5O_vcQp19XoYLMLTzewxW4q7vlNqFWG6-vCcqyC
 export const PHONE_E164 = `+84${site.phoneRaw.replace(/^0/, "")}`;
 
 export const defaultDescription =
-  "Công ty TNHH Kiến trúc Minh Phú chuyên thiết kế, thi công và cải tạo nhà phố tại TP.HCM. Báo giá minh bạch, đúng tiến độ. Hotline 0912 166 079.";
+  "Công ty TNHH Kiến trúc Minh Phú chuyên thiết kế, thi công và cải tạo nhà phố tại TP.HCM. Báo giá minh bạch, đúng tiến độ. Hotline 0938 671 154.";
 
 export function siteDescription(settings: Pick<SiteSettings, "shortName" | "phone" | "seoDescription">) {
   const custom = settings.seoDescription?.trim();

@@ -17,7 +17,7 @@ export const seoArticlesBatch2 = [
       "cải tạo không gian sống",
     ],
     excerpt:
-      "Xu hướng sửa chữa cải tạo nhà 2026: tối ưu công năng, chống thấm, nâng tầng và hoàn thiện thông minh. Tư vấn khảo sát miễn phí — hotline 0912 166 079.",
+      "Xu hướng sửa chữa cải tạo nhà 2026: tối ưu công năng, chống thấm, nâng tầng và hoàn thiện thông minh. Tư vấn khảo sát miễn phí — hotline 0938 671 154.",
     body: [
       "Năm 2026, nhu cầu sửa chữa cải tạo nhà 2026 tại TP.HCM tăng mạnh khi nhiều gia chủ chọn nâng cấp căn nhà hiện hữu thay vì chuyển nhà. Chi phí bất động sản cao, thời gian di dời và rủi ro mua nhà mới khiến cải tạo trở thành lựa chọn thực tế hơn. Bài viết này của Minh Phú Building tổng hợp xu hướng sửa chữa cải tạo nhà 2026 — từ công năng, vật liệu đến quy trình — giúp bạn lên kế hoạch nâng cấp không gian sống hiệu quả.",
       "Sửa chữa cải tạo nhà 2026 không còn dừng ở sơn lại tường hay thay gạch lát. Gia chủ ngày càng quan tâm đến an toàn kết cấu, tiết kiệm năng lượng, thẩm mỹ đồng bộ và thời gian thi công gọn. Khi nắm được xu hướng, bạn dễ trao đổi với nhà thầu, đọc dự toán và tránh các hạng mục lỗi thời hoặc thiếu bền vững.",
@@ -65,7 +65,7 @@ export const seoArticlesBatch2 = [
         text: "Kết luận — lên kế hoạch sửa chữa cải tạo nhà 2026",
       },
       "Sửa chữa cải tạo nhà 2026 thành công khi bắt đầu từ khảo sát, ưu tiên an toàn kết cấu và chống thấm rồi mới đến thẩm mỹ. Nắm xu hướng công năng, vật liệu và quy trình giúp bạn trao đổi hiệu quả với nhà thầu và kiểm soát ngân sách tốt hơn.",
-      "Nếu căn nhà của bạn cần nâng cấp, hãy gửi ảnh hiện trạng và mô tả nhu cầu. Minh Phú Building tư vấn phương án sửa chữa cải tạo nhà 2026 phù hợp ngân sách. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0912 166 079.",
+      "Nếu căn nhà của bạn cần nâng cấp, hãy gửi ảnh hiện trạng và mô tả nhu cầu. Minh Phú Building tư vấn phương án sửa chữa cải tạo nhà 2026 phù hợp ngân sách. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0938 671 154.",
     ],
     gallery: [
       {
@@ -102,7 +102,7 @@ export const seoArticlesBatch2 = [
       "nhà thầu sửa chữa cải tạo",
     ],
     excerpt:
-      "Sửa chữa cải tạo nhà trọn gói tại Minh Phú Building: quy trình rõ ràng, báo giá minh bạch và cam kết bàn giao đúng hạng mục. Nhận tư vấn — hotline 0912 166 079.",
+      "Sửa chữa cải tạo nhà trọn gói tại Minh Phú Building: quy trình rõ ràng, báo giá minh bạch và cam kết bàn giao đúng hạng mục. Nhận tư vấn — hotline 0938 671 154.",
     body: [
       "Nhiều gia chủ tại TP.HCM muốn một đầu mối chịu trách nhiệm toàn bộ quá trình nâng cấp căn nhà cũ — từ khảo sát, thi công đến bàn giao. Sửa chữa cải tạo nhà trọn gói chính là giải pháp đó: gom hạng mục chống thấm, điện nước, gia cố, hoàn thiện và nghiệm thu vào một hợp đồng. Bài viết này của Minh Phú Building giải thích quy trình, cách đọc báo giá và cam kết khi chọn sửa chữa cải tạo nhà trọn gói.",
       "Khác với thuê từng thợ rời cho từng hạng mục, sửa chữa cải tạo nhà trọn gói gắn trách nhiệm chất lượng và lịch trình vào một đơn vị. Gia chủ theo dõi được tiến độ, biên bản nghiệm thu và bảo hành sau bàn giao. Khi thông tin minh bạch ngay từ đầu, ngân sách và thời gian sống trong nhà mới dễ kiểm soát hơn.",
@@ -148,7 +148,7 @@ export const seoArticlesBatch2 = [
         text: "Kết luận — nhận dự toán sửa chữa cải tạo nhà trọn gói",
       },
       "Sửa chữa cải tạo nhà trọn gói phù hợp khi bạn muốn một đầu mối chịu trách nhiệm tiến độ, chất lượng và bàn giao. Hãy chọn đơn vị có quy trình nghiệm thu rõ, dự toán tách hạng mục và cam kết bảo hành bằng văn bản.",
-      "Nếu căn nhà của bạn cần nâng cấp, hãy gửi ảnh hiện trạng và mô tả nhu cầu. Minh Phú Building tư vấn phương án sửa chữa cải tạo nhà trọn gói phù hợp ngân sách. Liên hệ qua [báo giá sửa chữa trọn gói](/bang-bao-gia/sua-chua-tron-goi) hoặc hotline 0912 166 079.",
+      "Nếu căn nhà của bạn cần nâng cấp, hãy gửi ảnh hiện trạng và mô tả nhu cầu. Minh Phú Building tư vấn phương án sửa chữa cải tạo nhà trọn gói phù hợp ngân sách. Liên hệ qua [báo giá sửa chữa trọn gói](/bang-bao-gia/sua-chua-tron-goi) hoặc hotline 0938 671 154.",
     ],
     gallery: [
       {
@@ -181,7 +181,7 @@ export const seoArticlesBatch2 = [
       "phong cách tân cổ điển TP.HCM",
     ],
     excerpt:
-      "Thiết kế nhà phố tân cổ điển 2026: phong cách, mặt tiền và chi phí tham khảo. Tư vấn concept miễn phí — hotline 0912 166 079.",
+      "Thiết kế nhà phố tân cổ điển 2026: phong cách, mặt tiền và chi phí tham khảo. Tư vấn concept miễn phí — hotline 0938 671 154.",
     body: [
       "Phong cách tân cổ điển kết hợp nét sang trọng cổ điển với tiện nghi hiện đại — phù hợp nhà phố mặt tiền hẹp tại TP.HCM. Thiết kế nhà phố tân cổ điển đòi hỏi cân bằng giữa phào chỉ, cột, vòm cửa và không gian mở, ánh sáng tự nhiên. Bài viết này của Minh Phú Building hướng dẫn đặc trưng phong cách, nguyên tắc mặt tiền và chi phí tham khảo khi chọn thiết kế nhà phố tân cổ điển năm 2026.",
       "Khác với cổ điển thuần túy nặng nề, thiết kế nhà phố tân cổ điển nhẹ hơn: tông màu sáng, đường nét tinh gọn, vật liệu hiện đại như kính, thép sơn tĩnh điện. Mục tiêu là tạo ấn tượng mặt tiền đẹp mà vẫn đảm bảo công năng bên trong — điều quan trọng với lô đất 4–5m ngang phổ biến ở đô thị.",
@@ -229,7 +229,7 @@ export const seoArticlesBatch2 = [
         text: "Kết luận — tư vấn thiết kế nhà phố tân cổ điển",
       },
       "Thiết kế nhà phố tân cổ điển mang lại vẻ đẹp sang trọng, bền vững theo thời gian nếu cân bằng đúng giữa trang trí và công năng. Hãy chọn đơn vị có portfolio tân cổ điển, hồ sơ rõ ràng và tư vấn chi phí minh bạch.",
-      "Nếu bạn đang lên kế hoạch xây hoặc cải tạo nhà phố theo phong cách tân cổ điển, hãy gửi kích thước đất và nhu cầu. Minh Phú Building tư vấn concept thiết kế nhà phố tân cổ điển phù hợp. Liên hệ qua [thiết kế nhà phố](/dich-vu/thiet-ke-nha-pho) hoặc hotline 0912 166 079.",
+      "Nếu bạn đang lên kế hoạch xây hoặc cải tạo nhà phố theo phong cách tân cổ điển, hãy gửi kích thước đất và nhu cầu. Minh Phú Building tư vấn concept thiết kế nhà phố tân cổ điển phù hợp. Liên hệ qua [thiết kế nhà phố](/dich-vu/thiet-ke-nha-pho) hoặc hotline 0938 671 154.",
     ],
     gallery: [
       {
@@ -266,7 +266,7 @@ export const seoArticlesBatch2 = [
       "cải tạo nâng tầng TP.HCM",
     ],
     excerpt:
-      "Nâng tầng nhà phố 2026: điều kiện kết cấu, thủ tục xin phép và báo giá tham khảo. Khảo sát miễn phí — hotline 0912 166 079.",
+      "Nâng tầng nhà phố 2026: điều kiện kết cấu, thủ tục xin phép và báo giá tham khảo. Khảo sát miễn phí — hotline 0938 671 154.",
     body: [
       "Nâng tầng nhà phố là giải pháp tăng diện tích sử dụng khi lô đất hạn chế mở rộng ngang. Tuy nhiên, nâng tầng nhà phố đòi hỏi đánh giá kết cấu móng – cột – dầm kỹ lưỡng và thủ tục xin phép đúng quy định. Bài viết này của Minh Phú Building hướng dẫn điều kiện kết cấu, quy trình thủ tục và báo giá tham khảo khi có ý định nâng tầng nhà phố năm 2026.",
       "Không phải căn nhà nào cũng đủ điều kiện nâng tầng. Nâng tầng nhà phố an toàn cần khảo sát chuyên môn trước — tránh “chồng thêm tầng” chỉ dựa trên cảm quan hoặc kinh nghiệm thợ không có hồ sơ kết cấu.",
@@ -314,7 +314,7 @@ export const seoArticlesBatch2 = [
         text: "Kết luận — khảo sát trước khi nâng tầng nhà phố",
       },
       "Nâng tầng nhà phố thành công khi bắt đầu từ khảo sát kết cấu, có hồ sơ thiết kế và thủ tục đúng quy định. Đừng chọn nhà thầu báo giá nâng tầng nhà phố khi chưa đánh giá móng – khung.",
-      "Nếu căn nhà của bạn cần thêm tầng, hãy gửi ảnh hiện trạng và số tầng mong muốn. Minh Phú Building tư vấn phương án nâng tầng nhà phố phù hợp. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0912 166 079.",
+      "Nếu căn nhà của bạn cần thêm tầng, hãy gửi ảnh hiện trạng và số tầng mong muốn. Minh Phú Building tư vấn phương án nâng tầng nhà phố phù hợp. Liên hệ [trang liên hệ](/lien-he) hoặc hotline 0938 671 154.",
     ],
     gallery: [
       {
@@ -351,7 +351,7 @@ export const seoArticlesBatch2 = [
       "báo giá hoàn thiện nhà phố",
     ],
     excerpt:
-      "Hoàn thiện nội ngoại thất nhà phố: hạng mục, vật tư và thời gian thi công. Tư vấn dự toán — hotline 0912 166 079.",
+      "Hoàn thiện nội ngoại thất nhà phố: hạng mục, vật tư và thời gian thi công. Tư vấn dự toán — hotline 0938 671 154.",
     body: [
       "Sau khi phần thô hoàn tất, giai đoạn hoàn thiện nội ngoại thất nhà phố quyết định thẩm mỹ, độ bền và trải nghiệm sống. Hoàn thiện nội ngoại thất nhà phố gồm ốp lát, sơn, trần, cửa, thiết bị vệ sinh, mặt tiền và các hạng mục nội thất cơ bản. Bài viết này của Minh Phú Building liệt kê hạng mục, gợi ý vật tư và khung thời gian thi công khi triển khai hoàn thiện nội ngoại thất nhà phố.",
       "Nhiều gia chủ đã đầu tư phần thô kỹ nhưng cắt giảm hoàn thiện — dẫn đến thấm, nứt sơn, ốp lát bong sớm. Hoàn thiện nội ngoại thất nhà phố đúng chuẩn từ chống thấm, vật liệu đến thợ thi công giúp căn nhà “lên đời” bền vững.",
@@ -399,7 +399,7 @@ export const seoArticlesBatch2 = [
         text: "Kết luận — nhận dự toán hoàn thiện nội ngoại thất",
       },
       "Hoàn thiện nội ngoại thất nhà phố là giai đoạn “lên đời” căn nhà — đầu tư đúng hạng mục và vật tư giúp sống thoải mái lâu dài. Hãy chọn đơn vị có dự toán tách hạng mục, nghiệm thu rõ và bảo hành bằng văn bản.",
-      "Nếu nhà bạn đã xong phần thô và cần hoàn thiện nội ngoại thất nhà phố, hãy gửi ảnh hiện trạng và diện tích. Minh Phú Building tư vấn dự toán phù hợp. Liên hệ qua [bảng báo giá](/bang-bao-gia) hoặc hotline 0912 166 079.",
+      "Nếu nhà bạn đã xong phần thô và cần hoàn thiện nội ngoại thất nhà phố, hãy gửi ảnh hiện trạng và diện tích. Minh Phú Building tư vấn dự toán phù hợp. Liên hệ qua [bảng báo giá](/bang-bao-gia) hoặc hotline 0938 671 154.",
     ],
     gallery: [
       {

@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Write the second 100-keyword article pool.
  * Run: node scripts/generate-seo-batch5.mjs
  */
@@ -290,7 +290,7 @@ function buildBody(item, relatedHref) {
     { type: "h2", text: `Câu hỏi thường gặp về ${kw}` },
     ...brief.faqs,
     { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-    `Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với ${kw}, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.`,
+    `Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với ${kw}, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.`,
   ];
 }
 

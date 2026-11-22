@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Generate SEO articles for remaining keywords in the 100-keyword pool.
  * Run: node scripts/generate-seo-articles.mjs
  */
@@ -267,7 +267,7 @@ function buildBody(kw, cat, links) {
     `Làm sao tránh phát sinh chi phí? Chốt vật tư, tách hạng mục và nghiệm thu từng giai đoạn trước khi sang bước tiếp theo.`,
     { type: "h2", text: h2k },
     `Tóm lại, ${kw} hiệu quả khi bắt đầu từ khảo sát và dự toán minh bạch. Hãy chọn đơn vị có quy trình rõ, bảo hành bằng văn bản và kinh nghiệm nhà phố tại TP.HCM.`,
-    `Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0912 166 079 để được tư vấn ${kw} sát thực tế.`,
+    `Gửi ảnh hiện trạng và nhu cầu qua [trang liên hệ](/lien-he) hoặc gọi hotline 0938 671 154 để được tư vấn ${kw} sát thực tế.`,
   ];
 }
 
@@ -323,7 +323,7 @@ for (const item of KEYWORDS_100) {
 let out = `/** Auto-generated: ${articles.length} articles from 100-keyword pool. Do not edit by hand — run: node scripts/generate-seo-articles.mjs */\nconst m = (path: string) => \`/media/\${path}\`;\n\nexport const seoArticlesGenerated = [\n`;
 
 for (const a of articles) {
-  const excerpt = `${a.kw.charAt(0).toUpperCase() + a.kw.slice(1)} tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0912 166 079.`;
+  const excerpt = `${a.kw.charAt(0).toUpperCase() + a.kw.slice(1)} tại TP.HCM — tư vấn, quy trình và báo giá minh bạch. Minh Phú Building — hotline 0938 671 154.`;
   out += `  {\n`;
   out += `    title: "${esc(a.title)}",\n`;
   out += `    href: "${a.href}",\n`;

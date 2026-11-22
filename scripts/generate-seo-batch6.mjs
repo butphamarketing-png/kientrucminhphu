@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Third keyword pool: sizes, budgets, permits, structure, and house types
  * that were not on the site. Run: node scripts/generate-seo-batch6.mjs
  */
@@ -241,7 +241,7 @@ function buildBody(item, related) {
     { type: "h2", text: `Câu hỏi thường gặp về ${item.kw}` },
     ...brief.faqs,
     { type: "h2", text: "Xem hiện trạng rồi hãy chốt" },
-    `Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0912 166 079. Với ${item.kw}, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.`,
+    `Gửi kích thước đất hoặc ảnh nhà qua [trang liên hệ](/lien-he) hoặc gọi 0938 671 154. Với ${item.kw}, buổi đầu để chốt cách bố trí và danh mục việc, chưa phải lúc nhận một số tổng.`,
   ];
 }
 
