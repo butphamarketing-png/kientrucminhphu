@@ -385,11 +385,12 @@ img {
   display: none;
   background: var(--color-main);
   width: 100%;
-  padding: 5px;
+  padding: 4px 6px;
+  padding-bottom: calc(4px + env(safe-area-inset-bottom, 0px));
   bottom: 0;
   position: fixed;
   height: auto;
-  line-height: 25px;
+  line-height: 1;
   left: 0;
   right: 0;
   margin: 0 auto;
@@ -401,9 +402,10 @@ img {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 5px;
+  padding: 0 2px;
   list-style: none;
   margin: 0;
+  gap: 2px;
 }
 
 .fix-toolbar ul li {
@@ -414,17 +416,23 @@ img {
 }
 
 .fix-toolbar ul li a {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 100%;
+  min-height: 36px;
+  padding: 2px 0;
   cursor: pointer;
   color: #fff;
+  line-height: 1;
 }
 
 .fix-toolbar ul li a img {
-  height: 25px !important;
-  width: auto;
+  height: 22px !important;
+  width: 22px !important;
   margin: 0 auto;
   display: block;
+  object-fit: contain;
 }
 
 .fix-toolbar ul li a span {
@@ -440,7 +448,7 @@ img {
     transform: translateY(0);
   }
   40% {
-    transform: translateY(-7px);
+    transform: translateY(-4px);
   }
   55% {
     transform: translateY(0);
@@ -456,10 +464,10 @@ img {
 /* Match original: toolbar + footer padding only on small phones */
 @media (max-width: 767px) {
   body {
-    padding-bottom: 62px;
+    padding-bottom: calc(44px + env(safe-area-inset-bottom, 0px));
   }
   .progress-wrap {
-    bottom: 80px;
+    bottom: calc(52px + env(safe-area-inset-bottom, 0px));
     right: 12px;
   }
   .fix-toolbar {

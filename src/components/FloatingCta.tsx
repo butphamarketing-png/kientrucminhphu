@@ -134,9 +134,8 @@ export function FloatingCta({ settings = site }: { settings?: SiteSettings }) {
                 rel={item.external ? "noreferrer" : undefined}
                 title={item.label}
               >
-                <Image src={item.icon} alt={item.label} width={25} height={25} />
-                <br />
-                <span>{item.label}</span>
+                <Image src={item.icon} alt={item.label} width={22} height={22} />
+                <span className="sr-only">{item.label}</span>
               </a>
             </li>
           ))}
