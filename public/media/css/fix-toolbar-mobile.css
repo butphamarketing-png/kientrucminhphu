@@ -1,54 +1,123 @@
-/* Sau original.css — thanh liên hệ mobile mỏng hơn */
+/* Thanh dock mobile — nền trắng, nhãn + nút giữa nổi (kiểu clinic) */
 @media (max-width: 767px) {
   .fix-toolbar {
+    display: block !important;
+    background: #fff !important;
     padding: 0 !important;
     padding-bottom: env(safe-area-inset-bottom, 0px) !important;
-    line-height: 0 !important;
-    border-top: 1px solid rgba(255, 255, 255, 0.2) !important;
+    line-height: 1.15 !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.08) !important;
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.08) !important;
   }
 
-  .fix-toolbar ul {
-    padding: 3px 8px !important;
+  .fix-toolbar__list {
+    display: flex !important;
+    align-items: flex-end !important;
+    justify-content: space-between !important;
+    padding: 6px 4px 8px !important;
     margin: 0 !important;
+    list-style: none !important;
     gap: 0 !important;
-    align-items: center !important;
+    min-height: 52px;
   }
 
-  .fix-toolbar ul li {
+  .fix-toolbar__item {
+    flex: 1 1 0;
+    min-width: 0;
+    text-align: center;
     animation: none !important;
     transform: none !important;
   }
 
-  .fix-toolbar ul li a {
+  .fix-toolbar__link {
     display: flex !important;
+    flex-direction: column !important;
     align-items: center !important;
-    justify-content: center !important;
-    font-size: 0 !important;
-    line-height: 0 !important;
-    min-height: 0 !important;
-    height: 30px !important;
-    padding: 0 !important;
+    justify-content: flex-end !important;
+    gap: 3px !important;
+    padding: 2px 2px 0 !important;
+    height: auto !important;
+    min-height: 46px !important;
+    font-size: 10px !important;
+    line-height: 1.15 !important;
+    color: var(--color-main) !important;
+    font-weight: 600 !important;
+    text-transform: none !important;
   }
 
-  .fix-toolbar ul li a img {
-    height: 20px !important;
-    width: 20px !important;
-    max-height: 20px !important;
+  .fix-toolbar__link i {
+    font-size: 18px;
+    line-height: 1;
+    color: var(--color-main);
+  }
+
+  .fix-toolbar__link img {
+    display: block !important;
+    height: 22px !important;
+    width: 22px !important;
+    max-height: 22px !important;
+    object-fit: contain !important;
     margin: 0 auto !important;
+    filter: none !important;
   }
 
-  /* Next/Image bọc trong span — không ẩn như rule gốc display:none */
-  .fix-toolbar ul li a > span:not(.sr-only) {
-    display: inline-flex !important;
+  .fix-toolbar ul li a span:not(.fix-toolbar__label) {
+    display: none !important;
+  }
+
+  .fix-toolbar__label {
+    display: block !important;
+    font-size: 9px !important;
+    font-weight: 600 !important;
+    color: #444 !important;
+    line-height: 1.1 !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+  }
+
+  .fix-toolbar__item--center {
+    flex: 0 0 62px;
+    position: relative;
+    align-self: flex-end;
+    margin-top: -22px;
+    padding-bottom: 2px;
+  }
+
+  .fix-toolbar__fab {
+    display: flex !important;
+    flex-direction: column !important;
     align-items: center !important;
     justify-content: center !important;
-    width: 20px !important;
-    height: 20px !important;
-    line-height: 0 !important;
-    vertical-align: top !important;
+    gap: 2px !important;
+    margin: 0 auto !important;
+    width: 54px !important;
+    height: 54px !important;
+    border-radius: 50% !important;
+    background: var(--color-main) !important;
+    color: #fff !important;
+    box-shadow: 0 4px 14px rgba(17, 152, 220, 0.45) !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    line-height: 1.1 !important;
+    padding: 0 !important;
+    border: 3px solid #fff !important;
   }
 
-  .fix-toolbar ul li a span.sr-only {
+  .fix-toolbar__fab i {
+    font-size: 20px;
+    color: #fff;
+  }
+
+  .fix-toolbar__fab-label {
+    font-size: 8px !important;
+    font-weight: 700 !important;
+    color: #fff !important;
+    line-height: 1 !important;
+  }
+
+  .fix-toolbar .sr-only {
     position: absolute !important;
     width: 1px !important;
     height: 1px !important;
@@ -60,15 +129,20 @@
     border: 0 !important;
   }
 
+  /* Ghi đè rule original.css */
+  .fix-toolbar ul:not(.fix-toolbar__list) {
+    padding: 0 !important;
+  }
+
   #footer {
-    padding-bottom: 38px !important;
+    padding-bottom: 72px !important;
   }
 
   body {
-    padding-bottom: calc(36px + env(safe-area-inset-bottom, 0px)) !important;
+    padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)) !important;
   }
 
   .progress-wrap {
-    bottom: calc(44px + env(safe-area-inset-bottom, 0px)) !important;
+    bottom: calc(76px + env(safe-area-inset-bottom, 0px)) !important;
   }
 }

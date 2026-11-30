@@ -1,0 +1,109 @@
+/* Thanh liên hệ mobile — class riêng, không dùng .fix-toolbar */
+.mp-dock {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .mp-dock {
+    display: block;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 120;
+    background: #fff;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 -3px 14px rgba(0, 0, 0, 0.1);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .mp-dock__inner {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: end;
+    gap: 2px;
+    padding: 4px 6px 6px;
+    margin: 0;
+    min-height: 54px;
+  }
+
+  .mp-dock__btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 2px;
+    min-height: 48px;
+    padding: 0 2px 2px;
+    color: var(--color-main);
+    text-align: center;
+    font-size: 10px;
+    line-height: 1.1;
+  }
+
+  .mp-dock__ico {
+    font-size: 20px;
+    line-height: 1;
+    color: var(--color-main);
+  }
+
+  .mp-dock__img {
+    display: block;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+  }
+
+  .mp-dock__txt {
+    display: block !important;
+    font-size: 9px;
+    font-weight: 600;
+    color: #333;
+    line-height: 1.15;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .mp-dock__btn--fab {
+    margin-top: -20px;
+    padding-bottom: 0;
+  }
+
+  .mp-dock__fab {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: var(--color-main);
+    color: #fff;
+    font-size: 20px;
+    border: 3px solid #fff;
+    box-shadow: 0 4px 12px rgba(17, 152, 220, 0.45);
+  }
+
+  .mp-dock__txt--fab {
+    color: var(--color-main);
+    margin-top: 2px;
+  }
+
+  /* Ẩn thanh cũ nếu còn sót */
+  .fix-toolbar {
+    display: none !important;
+  }
+
+  body {
+    padding-bottom: calc(70px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+
+  #footer {
+    padding-bottom: 72px !important;
+  }
+
+  .progress-wrap {
+    bottom: calc(78px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+}

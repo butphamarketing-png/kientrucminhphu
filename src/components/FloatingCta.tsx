@@ -4,9 +4,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import { site } from "@/data/site";
 import type { SiteSettings } from "@/lib/cms/types";
-
-const DEFAULT_DIRECTIONS =
-  "https://www.google.com/maps/dir/?api=1&origin=&destination=71/4A%20Nguy%E1%BB%85n%20Duy%20Cung,%20P.%20An%20H%E1%BB%99i%20T%C3%A2y,%20H%E1%BB%93%20Ch%C3%AD%20Minh";
+import { MobileContactDock } from "@/components/MobileContactDock";
 
 export function FloatingCta({ settings = site }: { settings?: SiteSettings }) {
   const [showTop, setShowTop] = useState(false);
@@ -17,42 +15,6 @@ export function FloatingCta({ settings = site }: { settings?: SiteSettings }) {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
-
-  const items = [
-    {
-      id: "goidien",
-      href: `tel:${settings.phoneRaw}`,
-      label: "Gọi điện",
-      icon: "/media/assets/images/fp-phone.png",
-    },
-    {
-      id: "sms",
-      href: `sms:${settings.phoneRaw}`,
-      label: "Nhắn tin",
-      icon: "/media/assets/images/fp-sms.png",
-    },
-    {
-      id: "chiduong",
-      href: settings.mapDirections || DEFAULT_DIRECTIONS,
-      label: "Chỉ Đường",
-      icon: "/media/assets/images/fp-chiduong.png",
-      external: true,
-    },
-    {
-      id: "chatzalo",
-      href: settings.zalo,
-      label: "Chat zalo",
-      icon: "/media/assets/images/fp-zalo.png",
-      external: true,
-    },
-    {
-      id: "chatfb",
-      href: settings.messenger,
-      label: "Chat facebook",
-      icon: "/media/assets/images/fp-mess.png",
-      external: true,
-    },
-  ];
 
   return (
     <>
@@ -124,23 +86,7 @@ export function FloatingCta({ settings = site }: { settings?: SiteSettings }) {
         </a>
       </div>
 
-      <div className="fix-toolbar">
-        <ul>
-          {items.map((item, i) => (
-            <li key={item.id} style={{ animationDelay: `${i * 0.28}s` }}>
-              <a
-                href={item.href}
-                target={item.external ? "_blank" : undefined}
-                rel={item.external ? "noreferrer" : undefined}
-                title={item.label}
-              >
-                <Image src={item.icon} alt={item.label} width={20} height={20} />
-                <span className="sr-only">{item.label}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
+      <MobileContactDock settings={settings} />
     </>
   );
 }

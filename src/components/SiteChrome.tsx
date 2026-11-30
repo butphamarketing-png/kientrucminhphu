@@ -26,9 +26,10 @@ export function SiteChrome({
 
   return (
     <>
-      {/* eslint-disable-next-line @next/next/no-css-tags */}
+      {/* eslint-disable @next/next/no-css-tags -- legacy + mobile toolbar overrides */}
       <link rel="stylesheet" href="/media/css/original.css" />
-      <link rel="stylesheet" href="/media/css/fix-toolbar-mobile.css" />
+      <link rel="stylesheet" href="/media/css/mobile-dock.css" />
+      {/* eslint-enable @next/next/no-css-tags */}
       <a className="skip-link" href="#noi-dung">
         Đến nội dung chính
       </a>

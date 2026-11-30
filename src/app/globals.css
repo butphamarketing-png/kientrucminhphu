@@ -476,7 +476,11 @@ img {
     right: 12px;
   }
   .fix-toolbar {
-    display: block !important;
+    display: none !important;
+  }
+
+  .mp-dock {
+    display: block;
   }
   .float-cta-right,
   .btn-phone-float {

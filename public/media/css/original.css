@@ -656,7 +656,7 @@ coccocgrammar { display: none; }
 .fix-toolbar ul li { text-align: center; width: 20%; }
 .fix-toolbar ul li a { display: block; width: 100%; cursor: pointer; color: #fff; font-size: 30px; }
 .fix-toolbar ul li a img { height: 25px!important; width: auto; }
-.fix-toolbar ul li a span { font-weight: 400; color: #fff; font-size: 13px; display: none; }
+.fix-toolbar ul li a span.toolbar-caption { font-weight: 400; color: #fff; font-size: 13px; display: none; }
 
 /* Combo Phone */
 .support-online { position: fixed; z-index: 999; left: 10px; bottom: 0px; }
