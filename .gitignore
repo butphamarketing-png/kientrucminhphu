@@ -45,3 +45,4 @@ data/cms.json
 next-env.d.ts
 
 .vercel
+.env*
