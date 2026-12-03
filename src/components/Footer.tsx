@@ -125,16 +125,6 @@ export function Footer({
           <p className="copyright">
             Copyright © {new Date().getFullYear()} {settings.name}. All rights reserved
           </p>
-          <p className="footer-credit">
-            Website được thiết kế và vận hành bởi{" "}
-            <a
-              href="https://butphamarketing.com"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Bứt Phá Marketing
-            </a>
-          </p>
         </div>
       </div>
     </footer>

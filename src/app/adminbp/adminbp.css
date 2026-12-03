@@ -22,7 +22,6 @@ body:has(.adminbp-root) #footer,
 body:has(.adminbp-root) .float-cta-right,
 body:has(.adminbp-root) .fix-toolbar,
 body:has(.adminbp-root) .mp-dock,
-body:has(.adminbp-root) .mp-load,
 body:has(.adminbp-root) .progress-wrap,
 body:has(.adminbp-root) .skip-link {
   display: none !important;

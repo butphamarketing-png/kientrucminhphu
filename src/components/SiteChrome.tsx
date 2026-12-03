@@ -4,7 +4,6 @@ import { usePathname } from "next/navigation";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { FloatingCta } from "@/components/FloatingCta";
-import { SiteLoadingOverlay } from "@/components/SiteLoadingOverlay";
 import type { CmsFooterLink, CmsNavItem, SiteSettings } from "@/lib/cms/types";
 
 export function SiteChrome({
@@ -30,12 +29,7 @@ export function SiteChrome({
       {/* eslint-disable @next/next/no-css-tags -- legacy + mobile toolbar overrides */}
       <link rel="stylesheet" href="/media/css/original.css" />
       <link rel="stylesheet" href="/media/css/mobile-dock.css" />
-      <link rel="stylesheet" href="/media/css/site-loading.css" />
       {/* eslint-enable @next/next/no-css-tags */}
-      <SiteLoadingOverlay
-        logo={settings.logo || "/brand/logo-menu-lg.png.webp"}
-        shortName={settings.shortName}
-      />
       <a className="skip-link" href="#noi-dung">
         Đến nội dung chính
       </a>
